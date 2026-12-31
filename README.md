@@ -21,12 +21,14 @@ Start with:
 3. [Services and products](docs/planning/SERVICES_AND_PRODUCTS.md)
 4. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
 5. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
-6. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
+6. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
+7. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
 
 ## Working principles
 
 - Define the business before designing the website.
 - Separate confirmed capabilities from planned capabilities.
+- Keep business services distinct from Thamana's internally originated software.
 - Do not publish invented clients, testimonials, metrics, case studies, or delivery claims.
 - Keep business decisions and technical implementation independently maintainable.
 - Validate changes before declaring them production-ready.
