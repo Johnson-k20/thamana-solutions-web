@@ -177,23 +177,27 @@ The current capabilities should be grouped into four customer-facing service fam
 
 **Purpose:** Reduce repetitive manual work and improve consistency in defined business workflows.
 
-**Current capability basis:** Simple automations.
+**Current capability basis:** Simple workflow automation using tools such as n8n, including form-submission workflows, basic data collection and tallying, notifications, document generation, and internal business workflows.
 
-**Potential deliverables, subject to feasibility:**
-- Workflow discovery and mapping.
-- Automation of clearly defined repetitive steps.
-- Notifications, routing, and basic task hand-offs.
-- Form-to-spreadsheet or form-to-system workflows where supported.
-- Basic testing, documentation, and handover.
+**Potential deliverables, subject to project scope:**
+- Form-to-workflow automation, including capturing and routing submitted information.
+- Basic collection, consolidation, counting, and tallying of operational data.
+- Automated notifications and reminders through supported channels.
+- Generation of documents from structured data or approved templates.
+- Internal workflow automation, such as task routing, status updates, and hand-offs between team members or systems.
+- Connections between supported applications and services through available integrations.
+- Basic workflow testing, documentation, and handover.
 
 **Scope dependencies to confirm per project:**
-- Existing tools and subscription plans.
-- Available APIs, webhooks, and permissions.
-- Data formats and data quality.
-- Volume, frequency, and failure consequences.
-- Exception handling, monitoring, and ownership after launch.
+- Whether n8n is self-hosted or cloud-hosted, and who owns the instance and subscription.
+- The applications, APIs, credentials, and permissions involved.
+- Expected workflow volume, frequency, and data sensitivity.
+- Validation rules, duplicate submissions, incomplete data, and exception handling.
+- Notification channels and any associated provider costs.
+- Document templates, formatting requirements, and approval steps.
+- Logging, monitoring, backup, maintenance, and ownership when a workflow fails.
 
-**Do not promise by default:** complex enterprise orchestration, autonomous decision-making, zero-error operation, or automation of a process that has not first been understood and standardised.
+**Positioning boundary:** Present this as practical automation of defined, repeatable workflows. Do not imply that Thamana currently offers unrestricted enterprise process automation, autonomous decision-making, or guaranteed error-free operation.
 
 ### C. Software and Systems Integration
 
