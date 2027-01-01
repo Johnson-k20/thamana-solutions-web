@@ -54,19 +54,20 @@ Do not attempt to explain every service and product in the hero section.
 
 ### Section 1 — Hero
 
-**Purpose:** Explain who Thamana helps and the value it offers.
+**Purpose:** Explain who Thamana helps and the value it offers while establishing the approved visual identity.
 
-Working headline territory:
-- “A bridge to what’s next.”
-- “Practical technology for your next step.”
-- “Make your next business move with technology.”
+Brand signature: **Intelligent Solutions. Lasting Impact.**
 
-Supporting message should mention growing businesses and practical digital solutions without listing every technical capability.
+The supplied brand board's homepage mockup uses the headline **“Building intelligent solutions for a smarter tomorrow.”** Use it as the initial creative reference, then refine the supporting message so that the primary commercial audience—SME owners and decision-makers—immediately understands the business problems Thamana can help address.
+
+The bridge-to-the-next-step metaphor may inform the narrative, but should not displace the established brand tagline.
 
 Primary CTA: **Discuss a project**  
 Secondary CTA: **Explore our services**
 
-No tagline is approved yet.
+Visual direction: dark-first Obsidian Black/Graphite surfaces, Soft Platinum typography, and restrained Electric Cyan accents. Use the official logo lockup, not a reconstructed text or icon substitute.
+
+The supplied brand board establishes the brand tagline **“Intelligent Solutions. Lasting Impact.”** Keep it as the brand signature rather than forcing it to function as the full homepage headline. The board's mockup headline, **“Building intelligent solutions for a smarter tomorrow.”**, is a reference for tone and direction; the final hero copy must still explain the business value to SMEs.
 
 ### Section 2 — The business problem
 
@@ -224,7 +225,7 @@ If there is limited client work to show, use carefully labelled internal demonst
 
 ## 10. Decisions still required before design approval
 
-1. Approve or revise the positioning statement and tagline.
+1. Approve the final positioning statement and homepage headline; the brand tagline is established by the supplied board.
 2. Confirm final service names and public descriptions.
 3. Verify exact M-Pesa and eTIMS integration routes the team has used or is prepared to support.
 4. Confirm the team's delivery and support process.
