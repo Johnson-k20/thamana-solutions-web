@@ -1,0 +1,25 @@
+---
+import { siteConfig } from "@/config/site";
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="wordmark footer-wordmark" href="/">
+        <span class="wordmark-name">THAMANA</span>
+        <span class="wordmark-tagline">{siteConfig.tagline}</span>
+      </a>
+      <p class="footer-summary">Practical technology for business progress. Original products for wider human value.</p>
+    </div>
+    <div>
+      <p class="footer-heading">Explore</p>
+      <a href="/services/">Services</a><a href="/sectors/">Sectors</a><a href="/products/">Products</a><a href="/about/">About Thamana</a>
+    </div>
+    <div>
+      <p class="footer-heading">Start a conversation</p>
+      <a href="/contact/">Business and product enquiries</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {new Date().getFullYear()} Thamana Solutions.</span><span>{siteConfig.tagline}</span>
+  </div>
+</footer>

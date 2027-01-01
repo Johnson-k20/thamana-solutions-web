@@ -1,0 +1,15 @@
+---
+import type { Product } from "@/data/products";
+interface Props { product: Product; }
+const { product } = Astro.props;
+---
+<article class="content-card product-card">
+  <div class="card-topline">
+    <p class="card-index">THAMANA ORIGINAL</p>
+    <span class="status-badge">{product.maturity}</span>
+  </div>
+  <h3><a href={"/products/" + product.slug + "/"}>{product.name}</a></h3>
+  <p class="product-strapline">{product.strapline}</p>
+  <p>{product.summary}</p>
+  <a class="text-link" href={"/products/" + product.slug + "/"}>Explore product <span aria-hidden="true">→</span></a>
+</article>

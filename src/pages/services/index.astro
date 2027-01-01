@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageIntro from "@/components/PageIntro.astro";
+import ServiceCard from "@/components/ServiceCard.astro";
+import { services } from "@/data/services";
+---
+<BaseLayout title="Technology Services for Growing Businesses | Thamana" description="Explore Thamana's website development, business automation, custom software, system integration and technical support services.">
+<PageIntro eyebrow="SERVICES" title="Practical technology. Clearly scoped." description="We help businesses take practical next steps with digital experiences, workflow automation, software and technical support."/>
+<section class="content-section container"><div class="card-grid">{services.map((service)=><ServiceCard service={service}/>)}</div></section>
+<section class="cta-band"><div class="container cta-band-inner"><h2>Not sure which service fits your problem?</h2><a class="button" href="/contact/">Discuss your requirements</a></div></section>
+</BaseLayout>
