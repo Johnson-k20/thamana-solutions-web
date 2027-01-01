@@ -25,16 +25,21 @@ A team member can explain what Thamana does, whom it serves, and why it exists w
 ## 2. Customer and commercial focus
 
 ### Deliverables
-- Prioritised SME customer profiles.
+- Confirmed initial sector sequence:
+  1. Retail, wholesale and distribution.
+  2. Agriculture and agribusiness.
+  3. Professional and business services.
+  4. Hospitality and food services as a later expansion area.
+- Prioritised customer profiles within each initial sector.
 - The main business problems Thamana wants to solve first.
-- Initial industries or business types to pursue, if any.
+- Validation of customer access, problem intensity, willingness to pay, and delivery fit.
 - A clear explanation of the customer's journey from first contact to delivery and ongoing support.
 - Agreed initial commercial offers and the way customers can enquire.
 
 ### Acceptance criteria
-The homepage can speak to a recognisable primary audience and a real business need, rather than addressing every possible customer with generic technology language.
+The homepage and sector-relevant content can speak to recognisable business types and real operational problems. Sector choice must be supported by customer conversations, not only by assumptions about market size or founder familiarity.
 
-**Source:** [Business Model](BUSINESS_MODEL.md)
+**Source:** [Business Model](BUSINESS_MODEL.md) and [Sector Focus](SECTOR_FOCUS.md)
 
 ## 3. Service catalogue and delivery boundaries
 
@@ -151,7 +156,8 @@ Visual design may begin when the following are approved:
 
 - [ ] Company essence and strategic pillars.
 - [ ] Mission, vision, and positioning direction.
-- [ ] Primary customer and first-priority business problems.
+- [x] Initial sector sequence identified.
+- [ ] Customer profiles and priority business problems validated.
 - [ ] Current service catalogue and scope boundaries.
 - [ ] Product portfolio briefs and maturity labels.
 - [ ] Brand messaging hierarchy.
@@ -163,12 +169,12 @@ Not every future product detail must be finished before design. However, the web
 
 ## 10. Current discovery priorities
 
-Based on the founder's latest description, the next unresolved work should be addressed in this order:
-
-1. Define the primary SME customer and the business problems Thamana wants to tackle first.
-2. Detail the five current service capabilities and their delivery boundaries.
-3. Define what Unfettered, Echoes, Uelewa, and Mkulima each are intended to do.
-4. Record the actual state and intended first release of Thamana POS.
-5. Approve the relationship and hierarchy between the business-services pillar and the original-software pillar.
+1. Define the most promising customer profiles in retail/wholesale, agribusiness, and professional/business services.
+2. Interview accessible business owners and document recurring operational problems.
+3. Detail the five current service capabilities and their delivery boundaries.
+4. Define what Unfettered, Echoes, Uelewa, and Mkulima each are intended to do.
+5. Record the actual state and intended first release of Thamana POS.
+6. Establish readiness criteria for expanding deliberate sector focus into hospitality and food services.
+7. Approve the relationship and hierarchy between the business-services pillar and the original-software pillar.
 
 The purpose is not to slow the project down with paperwork. It is to prevent us from designing a polished site around assumptions that later need to be rewritten.
