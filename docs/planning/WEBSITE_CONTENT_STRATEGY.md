@@ -85,7 +85,7 @@ The service families are:
 3. Software and Systems Integration — standalone full-stack applications, backend services, APIs and supported integrations.
 4. Technical Support and Consultation — desktop/laptop diagnostics, software maintenance, configuration, general troubleshooting and appropriately scoped guidance.
 
-A website example from the supplied brand identity / agency material belongs under **Services → Digital Experiences** because it demonstrates website design and development. Until its source URL, asset provenance, ownership and display permissions are confirmed, it must be described only as an internal concept demonstration—not a client case study and not an independent Thamana product. Do not fabricate a project URL or product screenshots.
+A website example from the founder-supplied Thamana brand identity presentation belongs under **Services → Digital Experiences** because it demonstrates website design and development. Until its source URL, asset provenance, ownership and display permissions are confirmed, it must be described only as an internal concept demonstration—not a client case study and not an independent Thamana product. Do not fabricate a project URL or product screenshots.
 
 Explain customer outcomes before mentioning tools such as n8n. Scope provider APIs, hosting, security, data handling, monitoring and maintenance per engagement.
 
