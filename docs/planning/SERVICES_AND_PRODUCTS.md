@@ -133,3 +133,131 @@ A product may eventually be commercial, free, community-oriented, open-source, o
 2. Create one product brief each for Unfettered, Echoes, Uelewa, Mkulima, and Thamana POS.
 3. Assign an owner and current status to each offering.
 4. Record what has actually been built, tested, delivered, and supported.
+
+
+## 9. Website-facing service architecture
+
+The current capabilities should be grouped into four customer-facing service families. This is a presentation structure, not a claim that every possible deliverable within a family is already supported.
+
+### A. Digital Experiences
+
+**Purpose:** Help individuals and businesses establish or improve their presence online.
+
+**Current capability basis:** Personal websites, portfolio websites, business websites, and e-commerce websites.
+
+**Potential deliverables, subject to project scope:**
+- Website planning and page structure.
+- Responsive website design and development.
+- Content and media integration supplied or approved by the client.
+- Contact and enquiry pathways.
+- Product and catalogue presentation for e-commerce projects.
+- Agreed launch and handover support.
+
+**Scope dependencies to confirm per project:**
+- Number and complexity of pages.
+- Content writing, photography, branding, and other supplied assets.
+- E-commerce catalogue size and product variations.
+- Payment provider and fulfilment requirements.
+- Hosting, domain, email, maintenance, and update responsibilities.
+- Accessibility, SEO, analytics, and performance requirements.
+
+**Do not promise by default:** guaranteed search rankings, sales, conversion rates, custom payment integrations, ongoing content management, or unlimited revisions.
+
+### B. Business Automation
+
+**Purpose:** Reduce repetitive manual work and improve consistency in defined business workflows.
+
+**Current capability basis:** Simple automations.
+
+**Potential deliverables, subject to feasibility:**
+- Workflow discovery and mapping.
+- Automation of clearly defined repetitive steps.
+- Notifications, routing, and basic task hand-offs.
+- Form-to-spreadsheet or form-to-system workflows where supported.
+- Basic testing, documentation, and handover.
+
+**Scope dependencies to confirm per project:**
+- Existing tools and subscription plans.
+- Available APIs, webhooks, and permissions.
+- Data formats and data quality.
+- Volume, frequency, and failure consequences.
+- Exception handling, monitoring, and ownership after launch.
+
+**Do not promise by default:** complex enterprise orchestration, autonomous decision-making, zero-error operation, or automation of a process that has not first been understood and standardised.
+
+### C. Software and Systems Integration
+
+**Purpose:** Build or connect digital systems to support a defined operational need.
+
+**Current capability basis:** Integrations and custom software work, with exact scope to be agreed.
+
+**Potential deliverables, subject to technical assessment:**
+- Requirements discovery and solution scoping.
+- Small custom software components or applications where the team has the necessary capability.
+- Integration between supported platforms and services.
+- Data exchange or synchronisation where supported by the systems involved.
+- Testing, technical documentation, and handover.
+
+**Scope dependencies to confirm per project:**
+- Business requirements and acceptance criteria.
+- Platform/API documentation and access.
+- Authentication and permission model.
+- Data ownership, privacy, security, and retention.
+- Hosting and deployment environment.
+- Ongoing maintenance and third-party platform changes.
+
+**Do not imply:** universal system compatibility, guaranteed third-party API availability, or that every custom software category is currently within the team's delivery capacity.
+
+### D. Technical Support and Consultation
+
+**Purpose:** Help customers assess technology needs and maintain supported hardware.
+
+**Current capability basis:** Consultation and hardware maintenance.
+
+**Potential consultation areas, subject to team competence and agreed scope:**
+- Initial technology and requirements discussions.
+- Website or digital-project planning.
+- Review of a defined workflow or technical problem.
+- Practical recommendations and implementation options.
+
+**Potential hardware support, subject to service boundaries:**
+- Inspection and diagnosis of supported devices.
+- Agreed maintenance or repair work.
+- Advice on replacement or upgrade options.
+- Basic handover notes describing work performed.
+
+**Scope dependencies to confirm:**
+- Supported device types, brands, and fault categories.
+- Service location and whether work is remote, on-site, or workshop-based.
+- Availability and cost of replacement parts.
+- Diagnostic, labour, and transport charges.
+- Data backup, privacy, and customer authorisation.
+- Warranty and post-service responsibility.
+
+**Do not promise by default:** support for every device or fault, guaranteed repair outcomes, data recovery, cybersecurity incident response, or fixed turnaround times.
+
+## 10. Customer enquiry and delivery pattern
+
+The website should set a realistic expectation of how an engagement begins:
+
+1. **Enquiry:** The customer describes the business, problem, or desired outcome.
+2. **Discovery:** Thamana asks clarifying questions and reviews relevant constraints.
+3. **Recommendation and scope:** The parties agree on a suitable approach, deliverables, exclusions, dependencies, timeline, and commercial terms.
+4. **Delivery:** Work proceeds against agreed milestones and acceptance criteria.
+5. **Handover and support:** The customer receives the agreed handover; any ongoing support is defined separately.
+
+This is a proposed operating pattern. The team should confirm that it can follow it consistently before presenting it as a formal process.
+
+## 11. Service claims and proof required
+
+Before publishing a service page or detailed capability claim, record:
+
+- A named internal delivery owner.
+- The work the team can currently perform without external dependencies.
+- The work that requires a partner, contractor, or third-party platform.
+- A sample, demonstration, or completed project where available.
+- The normal customer inputs and project dependencies.
+- What is explicitly outside the service.
+- How testing, acceptance, handover, and support are handled.
+
+A service category should be published only at the level of specificity the team can substantiate. Broad category names are acceptable; detailed feature promises require evidence.
