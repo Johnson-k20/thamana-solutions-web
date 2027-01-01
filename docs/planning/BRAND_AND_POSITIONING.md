@@ -109,12 +109,16 @@ The current uploaded board is a visual reference, not a substitute for productio
 
 ### Visual language
 
+The approved working website direction is **Refined Technical Minimalism / Editorial Technical**. It translates the visual board into spacious, typography-led compositions rather than a literal reproduction of the mockup.
+
 - Dark-first composition using Obsidian Black and Graphite.
 - Platinum typography and fine neutral dividers.
 - Electric Cyan used selectively for emphasis and interaction.
 - Clean geometric structure, precise alignment, and generous negative space.
+- Open editorial rows and columns; rely on spacing and typography before enclosing content in cards.
 - Subtle technical grids, connected geometry, and dimensional forms where they reinforce the subject.
-- Controlled lighting and restrained glow; avoid excessive neon effects.
+- Selective atmospheric cyan/blue gradients and controlled lighting; avoid excessive neon effects or bright full-section gradients.
+- The rotating cube remains a reference from the earlier website exploration, not the defining visual motif of the new website. Prefer restrained geometry inspired by the angular monogram and connected-systems idea.
 - The light-background logo variant permits light surfaces where they improve legibility or content hierarchy. It does not, by itself, require a whole-site light-mode toggle.
 
 ### Typography
@@ -130,8 +134,10 @@ The previous repository, [`thamana-solutions3.0`](https://github.com/Johnson-k20
 Elements worth evaluating and selectively carrying forward:
 - Dark-first presentation with cyan accents.
 - Clean, spacious layouts and restrained scroll-reveal motion.
-- Geometric/dimensional visual motifs, including the cube imagery also echoed in the supplied brand board's website mockup.
+- Geometric/dimensional motifs as one possible visual language. The old rotating cube should not be reused as the new website's central hero device or repeated brand signature.
 - A clear services section, team introduction, and direct contact path.
+
+The supplied brand identity presentation remains the primary visual reference. The new website interprets its identity through the Refined Technical Minimalism / Editorial Technical direction documented in [Website Design Direction](DESIGN_DIRECTION.md).
 
 Do not copy the old implementation wholesale. In particular:
 - Replace its placeholder-style navigation mark with the official Thamana logo assets.
