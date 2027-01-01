@@ -14,6 +14,12 @@ Thamana's early customer-discovery focus is:
 
 Hospitality and food services remain a later focused expansion area.
 
+## 2. Mkulima and the agricultural platform direction
+
+Thamana's Mkulima product is intended to connect smallholder farmers with buyers. Its proposed differentiator is a data-driven agricultural model that estimates likely yield or harvest availability and alerts relevant buyers ahead of harvest. The aim is to make expected supply more visible and improve sourcing and market coordination. This is a proposed direction requiring field validation, not a finished product or proven forecasting capability. See [Mkulima Product Direction](MKULIMA_PRODUCT_DIRECTION.md) for the working concept, workflow, data considerations, risks, and open decisions.
+
+The platform ambition does not replace direct service work. Thamana should also identify and solve individual farmer and cooperative problems that fit its current capabilities. Those engagements can provide learning, trust, and insight, but client information must not be reused as product training or platform data without appropriate notice, permissions, and safeguards.
+
 ## 2. Smallholder farmers
 
 ### Why this group matters
@@ -21,6 +27,8 @@ Smallholder farmers are a priority audience for understanding agricultural workf
 
 ### Problems to investigate, not assume
 - Access to timely, useful farming information.
+- Visibility of expected harvests to prospective buyers and aggregators.
+- Reliable ways to communicate likely crop, quantity, location, and harvest timing.
 - Keeping farm activity, input, cost, and production records.
 - Finding buyers and understanding market or price information.
 - Coordinating collection, transport, and produce sales.
@@ -34,6 +42,8 @@ Smallholder farmers may be users or beneficiaries without being the paying custo
 Do not propose an app as the default answer. First establish the farmer's existing workflow, the value of solving the problem, who benefits, who pays, and how the service would work under local connectivity and device constraints.
 
 ## 3. Agricultural cooperatives and farmer organisations
+
+Cooperatives may be important institutional participants in Mkulima: they could help consolidate member production information, coordinate collection, and communicate expected supply to buyers. Their ability and willingness to perform these roles must be tested.
 
 ### Why this group matters
 Cooperatives may provide a practical route to understanding shared farmer needs and may have administrative or operational workflows that can justify organisational technology.
