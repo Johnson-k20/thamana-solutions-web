@@ -81,7 +81,9 @@ Thamana's internal projects currently named by the founder are:
 
 The stated collective motivation is to enlighten the community, bring people together, encourage oneness, and create software with value that can endure for future generations.
 
-The product-by-product business model is still unknown. Each project needs its own definition covering:
+Mkulima has a more specific proposed direction: connect smallholder farmers with buyers using a data-driven model to estimate expected yield or harvest availability and alert relevant buyers. Its detailed product brief is in [Mkulima Product Direction](MKULIMA_PRODUCT_DIRECTION.md). The model, data, initial crop/geography, trust mechanisms, and revenue approach remain to be validated.
+
+The product-by-product business model for the rest of the portfolio is still unknown. Each project needs its own definition covering:
 
 - Problem or human need addressed.
 - Intended users and community.
