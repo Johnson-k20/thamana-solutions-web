@@ -32,3 +32,8 @@ jobs:
           test -s dist/sitemap.xml
           test -s dist/robots.txt
           test -s dist/index.html
+          test -s dist/services/index.html
+          test -s dist/products/index.html
+          test -s dist/sectors/index.html
+          test -s dist/products/unfettered/creative/index.html
+          test -s dist/products/unfettered/kenya/index.html
