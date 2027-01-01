@@ -23,7 +23,17 @@ The recommended hierarchy is:
 
 The homepage should lead with the business-enablement proposition because SMEs are the primary commercial audience. The original software portfolio should have a prominent but distinct place in the site architecture. Do not make both pillars compete for the same hero message.
 
-## 3. Audience groups and journeys
+## 3. Audience groups and sector priorities
+
+The initial commercial focus is three sector groups, in this sequence:
+
+1. **Retail, wholesale and distribution**
+2. **Agriculture and agribusiness**
+3. **Professional and business services**
+
+**Hospitality and food services** are a later expansion area. This is a go-to-market priority, not an exclusion: Thamana may still consider suitable hospitality enquiries when the requested work fits current capabilities, but should not position hospitality as a primary vertical until its readiness criteria are met.
+
+The priority sectors are explored in [Sector Focus](SECTOR_FOCUS.md). Website content should speak to the problems and workflows of real customer profiles within these sectors, rather than merely displaying a row of industry names.
 
 ### Primary: SME owners and decision-makers
 
@@ -35,7 +45,7 @@ Likely needs:
 - Get technical guidance before committing to a solution.
 - Maintain business hardware.
 
-Desired journey: understand the business problem Thamana addresses → identify a relevant service → see credible evidence and delivery boundaries → make an enquiry or request a consultation.
+Desired journey: understand the business problem Thamana addresses → recognise a relevant sector-specific challenge → identify an appropriate service → see credible evidence and delivery boundaries → make an enquiry or request a consultation.
 
 ### Secondary: Individuals and organisations seeking web services
 
