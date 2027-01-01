@@ -27,6 +27,8 @@ These are potential routes to customer conversations, context, and trust. They a
 
 ## 3. Sector 1 — Retail, wholesale and distribution
 
+The team expects to have contacts and relationship-based access in this sector. These relationships are an early route to discovery, not evidence of confirmed demand or customers. Prioritise conversations with independent retailers, wholesalers, stockists, hardware businesses, and small distributors.
+
 ### Candidate customer profiles
 - Independent retailers and minimarts.
 - Wholesale shops and stockists.
@@ -56,13 +58,13 @@ A validated need for connected retail workflows could inform the future POS and 
 
 Agriculture is not one homogeneous customer market. Thamana should distinguish people who produce, aggregate, process, distribute, or supply agricultural goods.
 
-### Candidate customer profiles
-- Commercial farms and organised producer groups.
-- Cooperatives and farmer organisations.
-- Agro-dealers and farm-input suppliers.
-- Produce aggregators and distributors.
-- Small agricultural processors and value-addition businesses.
-- Agricultural service providers.
+### Initial customer focus
+- Smallholder farmers as a priority audience for understanding agricultural workflows and needs.
+- Agricultural cooperatives and farmer organisations as potential institutional customers and channels for reaching groups of farmers.
+
+Smallholder farmers may be users or beneficiaries without being the direct paying customer. Cooperatives, aggregators, buyers, input suppliers, service providers, or development programmes may be potential payers or partners; this requires validation.
+
+Agro-dealers, produce aggregators, distributors, processors, and agricultural service providers remain relevant adjacent profiles, but are not the first discovery focus.
 
 ### Problems to investigate
 - Fragmented farmer, member, supplier, or customer records.
@@ -82,7 +84,7 @@ Agriculture is not one homogeneous customer market. Thamana should distinguish p
 ### Important market distinction
 A smallholder farmer, an agro-dealer, a cooperative, and a produce aggregator have different problems, budgets, buying processes, connectivity conditions, and decision-makers. Do not treat them as one customer persona.
 
-Initial discovery should test where Thamana has the strongest access and where a business has both a meaningful problem and the ability to pay for a solution. Avoid assuming every farmer needs or can afford a custom application.
+Initial discovery should focus on smallholder farmers and cooperatives. Test who experiences the problem, who benefits, who makes the buying decision, and who pays. Avoid assuming every farmer needs or can afford a custom application. See `PRIORITY_CUSTOMER_SEGMENTS.md` for the working segment definitions and discovery approach.
 
 ### Longer-term opportunity
 Agribusiness experience could inform products such as Mkulima, but the product's actual purpose and status must be documented separately. Do not assume that every agribusiness service engagement should lead to Mkulima or that Mkulima is already available.
