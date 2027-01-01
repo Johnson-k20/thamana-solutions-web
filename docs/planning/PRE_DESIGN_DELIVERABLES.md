@@ -1,8 +1,8 @@
 # Thamana Solutions — Pre-Design Deliverables
 
-**Status:** Active discovery checklist  
-**Phase gate:** These deliverables must be agreed before visual design begins.  
-**Purpose:** Turn the founder's direction into decisions, content, and evidence that can guide a coherent website.
+**Status:** Discovery and publication-readiness checklist; the website design direction is approved and first implementation is in progress.  
+**Phase gate:** Remaining discovery items inform iterative content and visual refinement and must be resolved before the relevant claims or functions are published.  
+**Purpose:** Track the business, content, proof, brand-asset and operational decisions required to complete and responsibly launch the website.
 
 This document is the control sheet for discovery. The supporting documents in this folder hold the detail. Do not duplicate full specifications here; link to their source of truth and record approval status.
 
@@ -101,7 +101,8 @@ A visitor can understand the purpose and maturity of each project without confus
 - Message hierarchy for the homepage.
 - Clear terminology for services, internal products, and the team.
 - Approved logo files and usage rules.
-- Initial colour, typography, and imagery direction to inform—not replace—the design phase.
+- Approved website design direction and the documented design system.
+- Exact typeface files/weights and approved production logo assets for implementation.
 
 ### Acceptance criteria
 The company sounds consistent across the homepage, service descriptions, product pages, and contact experience. The visual identity must express the strategy rather than compensate for unclear positioning.
@@ -150,9 +151,11 @@ The chosen architecture supports the agreed website requirements and can be depl
 
 **Source:** [Technical Specification](TECHNICAL_SPECIFICATION.md)
 
-## 9. Design-entry approval gate
+## 9. Design baseline and remaining approval items
 
-Visual design may begin when the following are approved:
+The working visual baseline is approved and implementation has begun. The source of truth is [Website Design Direction](DESIGN_DIRECTION.md), supported by [Brand and Positioning](BRAND_AND_POSITIONING.md). This does not mean the site is ready for public release.
+
+The following business, content and operational decisions remain open or require final confirmation:
 
 - [ ] Company essence and strategic pillars.
 - [ ] Mission, vision, and positioning direction.
@@ -160,8 +163,8 @@ Visual design may begin when the following are approved:
 - [ ] Customer profiles and priority business problems validated.
 - [ ] Current service catalogue and scope boundaries.
 - [ ] Product portfolio briefs and maturity labels.
-- [ ] Brand messaging hierarchy.
-- [ ] Sitemap and page objectives.
+- [x] Brand messaging hierarchy and Refined Technical Minimalism / Editorial Technical visual direction documented.
+- [x] Initial sitemap and page objectives implemented; review remains part of QA.
 - [ ] Available proof, brand assets, and verified contact channels.
 - [ ] Technical and hosting constraints.
 
@@ -177,4 +180,4 @@ Not every future product detail must be finished before design. However, the web
 6. Establish readiness criteria for expanding deliberate sector focus into hospitality and food services.
 7. Approve the relationship and hierarchy between the business-services pillar and the original-software pillar.
 
-The purpose is not to slow the project down with paperwork. It is to prevent us from designing a polished site around assumptions that later need to be rewritten.
+The purpose is not to slow the project down with paperwork. It is to prevent a polished website from publishing assumptions as facts, exposing unapproved personal information, or accepting enquiries without a working and accountable receiver.
