@@ -1,240 +1,229 @@
 # Thamana Solutions — Website Content Strategy
 
-**Status:** Working content strategy based on founder-provided direction and capability discovery  
-**Purpose:** Establish what the website should communicate, in what order, and with what level of specificity before visual design and implementation.
+**Status:** Working content strategy aligned to the current company and product portfolio direction  
+**Purpose:** Define what the website communicates, in what order, and with what level of specificity before implementation.
 
 ## 1. Strategic communication objective
 
-The website must make three things clear within a short visit:
+The website must communicate two distinct pillars:
 
-1. Thamana helps small and medium-sized businesses improve how they operate and take practical next steps with technology.
-2. Thamana can deliver defined digital services today, including websites and e-commerce, workflow automation, full-stack application and backend development, supported integrations, and bounded technical support.
-3. Thamana also originates its own software projects. These projects have a wider purpose and must be presented separately from client services, with honest maturity labels.
+1. **Client services:** Thamana helps small and medium-sized businesses improve operations, digital presence and service delivery through appropriately scoped technology.
+2. **Original products:** Thamana independently develops software initiatives addressing knowledge, creativity, cultural memory, personal reflection, agriculture and business operations.
 
-The site should communicate capability and ambition without presenting Thamana as a mature enterprise consultancy or implying unverified delivery experience.
+The first pillar is the primary commercial proposition and should lead the homepage. The product portfolio should be visible and meaningful, but should not compete with the services proposition or be presented as a catalogue of finished products.
 
-## 2. Primary audience and conversion
+Communicate capability and ambition without implying mature-enterprise scale, unverified delivery experience or product readiness.
 
-**Primary audience:** Owners and decision-makers in small and medium-sized businesses.
+## 2. Primary audience, sectors and conversion
 
-**Initial sector focus:**
-- Retail, wholesale, and distribution.
-- Agriculture and agribusiness.
-- Professional and business services.
+**Primary commercial audience:** Owners and decision-makers in small and medium-sized businesses.
 
-Hospitality and food services are a later focused expansion area, though suitable enquiries may still be considered.
+**Initial sector priorities:**
+1. Retail, wholesale and distribution.
+2. Agriculture and agribusiness.
+3. Professional and business services.
 
-**Primary conversion:** A qualified business enquiry that describes the organisation, its challenge, and the kind of help being considered.
+Hospitality and food services remain a later focused expansion area. Suitable enquiries may still be considered where the work fits current capabilities.
 
-**Secondary conversions:** Requests for a consultation, enquiries about a specific service, and interest in an individual Thamana product where its status supports that action.
+**Primary conversion:** A qualified business enquiry explaining the organisation, its challenge and the help being considered.
 
-Avoid generic calls to action that do not tell visitors what happens next. Prefer language such as “Discuss a project”, “Tell us what you need”, or “Explore our services”.
+**Secondary conversions:** Consultation requests, service-specific enquiries, and product-interest actions only where an appropriate action actually exists.
 
-## 3. Core message
+## 3. Core company positioning
 
-### Recommended working positioning
+**Brand signature:** **Intelligent Solutions. Lasting Impact.**
 
-Thamana Solutions helps growing businesses take practical steps forward with technology. From digital experiences and workflow automation to custom applications, system integrations, and technical support, the team works with businesses to understand their needs and implement appropriately scoped solutions.
+**Working positioning statement:**
 
-Alongside client services, Thamana develops original software intended to broaden knowledge, connect people, and create enduring value.
+Thamana Solutions helps growing businesses take practical steps forward with technology. From digital experiences and workflow automation to custom applications, supported integrations and technical support, we work with businesses to understand their needs and implement appropriately scoped solutions.
 
-This is working copy for refinement and approval, not final legal or corporate wording.
+Alongside client services, Thamana develops original software intended to broaden knowledge, connect people and create enduring value.
 
-### Message hierarchy
+This is working copy for approval, not final legal or corporate wording.
 
-1. **Business progress:** Make business operations and customer experiences work better.
-2. **Practical capabilities:** Explain the services in customer language.
-3. **Responsible delivery:** Understand the problem, agree on scope, implement, test, and hand over.
-4. **Sector relevance:** Show that Thamana understands workflows in its initial target sectors.
-5. **Original products:** Introduce the separate product portfolio and the purpose behind it.
+**Message hierarchy**
+1. Business progress and practical outcomes.
+2. Services Thamana can currently scope and deliver.
+3. Responsible discovery, implementation, testing and handover.
+4. Relevance to the initial target sectors.
+5. Original software and the wider purpose behind it.
 
-Do not attempt to explain every service and product in the hero section.
+Do not attempt to explain every service and product in the homepage hero.
 
-## 4. Proposed homepage narrative
+## 4. Recommended information architecture
+
+- **Home** — commercial proposition, key services, sector relevance, delivery approach, verified evidence and a concise introduction to original products.
+- **Services** — the four service families, deliverables, use cases, dependencies and enquiry paths.
+- **Products** — Thamana-originated software, distinct from contracted client work, with accurate maturity labels.
+- **About** — company purpose, approach, team and the relationship between services and original products.
+- **Work / Demonstrations** — verified client work and internal demonstrations, clearly distinguished and labelled.
+- **Insights** — optional; publish only when the team can maintain useful, accurate material.
+- **Contact** — business enquiry route and a separate route for product/community enquiries if needed.
+
+Keep the sitemap lean. Do not create empty product pages or unsupported case studies.
+
+## 5. Homepage narrative
 
 ### Section 1 — Hero
 
-**Purpose:** Explain who Thamana helps and the value it offers while establishing the approved visual identity.
+**Brand signature:** Intelligent Solutions. Lasting Impact.
 
-Brand signature: **Intelligent Solutions. Lasting Impact.**
+The supplied brand board's creative reference headline is **“Building intelligent solutions for a smarter tomorrow.”** It may be refined, but the final hero must immediately clarify the value to SME owners and decision-makers.
 
-The supplied brand board's homepage mockup uses the headline **“Building intelligent solutions for a smarter tomorrow.”** Use it as the initial creative reference, then refine the supporting message so that the primary commercial audience—SME owners and decision-makers—immediately understands the business problems Thamana can help address.
-
-The bridge-to-the-next-step metaphor may inform the narrative, but should not displace the established brand tagline.
+Suggested supporting message: *We help growing businesses improve how they work, serve customers and use technology—through practical digital solutions built around real needs.*
 
 Primary CTA: **Discuss a project**  
 Secondary CTA: **Explore our services**
 
-Visual direction: dark-first Obsidian Black/Graphite surfaces, Soft Platinum typography, and restrained Electric Cyan accents. Use the official logo lockup, not a reconstructed text or icon substitute.
+Visual direction: retain the established dark-first identity—Obsidian Black and Graphite, Soft Platinum typography, restrained Electric Cyan accents and the official logo lockup. Do not redesign the brand to accommodate the content.
 
-The supplied brand board establishes the brand tagline **“Intelligent Solutions. Lasting Impact.”** Keep it as the brand signature rather than forcing it to function as the full homepage headline. The board's mockup headline, **“Building intelligent solutions for a smarter tomorrow.”**, is a reference for tone and direction; the final hero copy must still explain the business value to SMEs.
+### Section 2 — Business problems
 
-### Section 2 — The business problem
-
-Describe recognisable situations:
-- Important work still depends on repetitive manual steps.
+Use recognisable situations without implying every business has all of them:
+- Repetitive work still depends on manual steps.
 - Business information is scattered across tools and records.
 - Customers struggle to discover products or reach the business online.
-- Existing systems do not communicate with each other.
+- Existing systems do not communicate.
 - The business needs a digital solution but is unsure where to start.
-
-Do not suggest that every business has all these problems.
 
 ### Section 3 — Services
 
-Present four clear service families:
+Present four service families:
 
-1. **Digital Experiences** — personal, portfolio, business, and e-commerce websites; catalogue, cart, checkout, and scoped third-party API integrations.
-2. **Business Automation** — n8n-supported workflows for form submissions, data collection and tallying, notifications, document generation, and internal processes.
-3. **Software and Systems Integration** — standalone full-stack applications, backend services, APIs, and integrations between supported systems.
-4. **Technical Support and Consultation** — computer diagnostics, software maintenance, troubleshooting, and appropriately scoped technical guidance.
+1. **Digital Experiences** — personal, portfolio, business and e-commerce websites; catalogue, cart, checkout and scoped third-party API integrations.
+2. **Business Automation** — n8n-supported workflows for form submissions, data collection and tallying, notifications, document generation and internal processes.
+3. **Software and Systems Integration** — standalone full-stack applications, backend services, APIs and integrations between supported systems.
+4. **Technical Support and Consultation** — computer diagnostics, software maintenance, troubleshooting and appropriately scoped technical guidance.
 
-Each family should lead to a fuller explanation of use cases, deliverables, dependencies, and enquiry route.
+Explain customer outcomes first and technical mechanisms second.
 
 ### Section 4 — Sector relevance
 
-Feature the three initial focus sectors:
-- Retail, wholesale and distribution.
-- Agriculture and agribusiness.
-- Professional and business services.
-
-For each, describe a small number of relevant operational challenges and connect them to services Thamana can currently scope. Do not imply that Thamana has a specialised vertical product or proven sector results unless verified.
+Feature the three initial sectors: retail/wholesale/distribution; agriculture/agribusiness; professional/business services. Describe concrete workflows and connect them to services Thamana can currently scope. Do not imply specialist vertical products or proven sector results without evidence.
 
 ### Section 5 — How engagement works
 
-Use a simple, honest process:
-
+Proposed process:
 1. **Understand** — learn about the business and the problem.
-2. **Define** — agree on a suitable approach, scope, dependencies, and expected outcome.
+2. **Define** — agree on approach, scope, dependencies and expected outcome.
 3. **Build** — implement and test the agreed solution.
 4. **Handover and support** — document the work and define any ongoing support.
 
-This process must be operationally confirmed by the team before being presented as a guaranteed formal delivery method.
+Confirm that the team can consistently operate this process before presenting it as a formal service commitment.
 
-### Section 6 — Original software
+### Section 6 — Original products
 
-Introduce Thamana's own software work as a distinct part of the company's identity.
+Introduce the portfolio as Thamana's independent software work. Explain the broader purpose: building tools and experiences that can educate, connect and serve people and communities over time.
 
-Explain the broader purpose: creating tools and experiences that can enlighten, connect, and serve communities over time.
-
-Show only projects with verified descriptions and accurate status labels. Do not make the product portfolio appear to be a catalogue of finished commercial products.
+Show product cards with clear maturity labels. A prototype or concept visual must never be presented as a screenshot of a released product.
 
 ### Section 7 — Closing CTA
 
-Invite business owners to explain a challenge or discuss a project. Provide a clear route to contact the team.
+Invite business owners to describe a challenge or discuss a project. State what happens after submitting an enquiry only once the team has agreed on an operational process.
 
-## 5. Service-page content framework
+## 6. Products page content strategy
 
-Every service page or section should answer:
+**Page purpose:** Help visitors understand what Thamana is independently building, why each initiative exists, who it is intended to serve and what stage it has reached.
 
-- What is the service?
-- Which business problem or user need can it address?
+**Suggested introduction:**
+
+### Building beyond client solutions
+
+Our work extends beyond the solutions we develop for businesses. We also build independent digital products addressing challenges in knowledge, creativity, culture, agriculture, personal reflection and business operations.
+
+Each project begins with a problem worth understanding. We research, build, test and refine our ideas while remaining clear about what exists today and what is still taking shape.
+
+**Recommended portfolio order and grouping**
+
+1. **Unfettered — Culture, creativity and ideas**
+   - Unfettered Creative: a digital literary salon and home for creative and intellectual work.
+   - Unfettered Kenya: a living archive of contemporary Kenyan cultural memory and everyday life.
+   - They share a philosophical identity but are distinct experiences with different content, provenance, rights and governance needs.
+   - Status: prototype / concept validation.
+
+2. **Uelewa — Practical knowledge and learning**
+   - Community-centred learning through accessible lessons, real-world scenarios and small learning Circles.
+   - Initial focus: financial and civic literacy.
+   - Status: prototype.
+
+3. **Echoes — Personal memory**
+   - A voice-first personal memory and reflection platform.
+   - Status: early development.
+
+4. **Mkulima — Agriculture and market coordination**
+   - An agricultural initiative connecting smallholder farmers and buyers, exploring data-informed expected-harvest insights.
+   - Status: concept / exploration; field validation required.
+
+5. **Thamana POS — Business operations**
+   - A lightweight, offline-first point-of-sale product for SMEs.
+   - Status: in development; incomplete and not available for production use.
+
+Each card should include: name, specific description, audience, maturity label, truthful visual evidence and a next action that exists. A single Products page is enough for the first release; individual product pages can follow when their content and evidence are ready.
+
+## 7. Service-page content framework and boundaries
+
+Every service description must answer:
+- What is the service and which problem can it address?
 - What can Thamana deliver today?
-- What depends on third parties, client access, or project complexity?
-- What is outside the current scope?
+- What depends on third parties, client access or project complexity?
+- What is outside current scope?
 - What information should a prospective customer provide?
 - What is the next step?
 
 ### Digital Experiences
 
-Describe website work from personal and portfolio sites through business and e-commerce websites. E-commerce scope may include catalogue presentation, cart, checkout, and integrations with supported third-party services through APIs.
+Describe work from personal and portfolio websites through business and e-commerce websites. E-commerce scope may include catalogue presentation, cart, checkout and supported third-party API integrations.
 
-M-Pesa payment services and eTIMS-related integrations may be discussed only as project-dependent integrations. Availability depends on the applicable provider/API, access, eligibility, configuration, and requirements. Do not imply Thamana is itself a KRA-certified eTIMS product or provider.
-
-Do not guarantee search rankings, sales, conversion rates, or universal payment-provider compatibility.
+M-Pesa payment services and eTIMS-related integrations are project-dependent. Availability depends on provider APIs, access, eligibility, configuration and requirements. Do not imply Thamana is a KRA-certified eTIMS product/provider. Do not guarantee search rankings, sales, conversion rates or universal payment compatibility.
 
 ### Business Automation
 
-Describe practical automation of defined, repeatable workflows. Current reported examples include:
-- Form submission capture and routing.
-- Simple data collection, consolidation, and tallying.
-- Notifications and reminders.
-- Document generation from structured data or templates.
-- Internal task routing, updates, and hand-offs.
-
-n8n is a tool the team uses. Explain customer outcomes first; name the tool where useful. Hosting, credentials, data sensitivity, failure handling, monitoring, and maintenance must be scoped.
+Current reported examples include form capture/routing, simple data collection and consolidation, notifications, document generation and internal task routing. n8n is an implementation tool, not the customer proposition. Scope hosting, credentials, sensitive data, failure handling, monitoring and maintenance.
 
 ### Software and Systems Integration
 
-Describe the ability to build standalone full-stack applications and backend services, as well as connect supported systems through APIs.
-
-Do not claim unlimited scale, enterprise-grade high availability, or high-traffic performance without evidence. Assess workload, security, hosting, backup, monitoring, recovery, and scaling requirements for each project. The team's production-scale engineering experience is still developing.
+Describe standalone full-stack applications, backend services and supported API integrations. Do not claim unlimited scale, enterprise-grade availability or high-traffic performance without evidence. Assess workload, security, hosting, backups, monitoring, recovery and scaling per project.
 
 ### Technical Support and Consultation
 
-Describe current computer support narrowly:
-- Desktop and laptop diagnostics.
-- Operating system and software installation/configuration.
-- Software maintenance.
-- General troubleshooting.
-- Basic hardware checks and fault identification.
+Keep current computer support specific: desktop/laptop diagnostics, operating system and software installation/configuration, software maintenance, general troubleshooting and basic hardware checks/fault identification. Do not advertise specialist electronics repair, component replacement or data recovery as established services. Confirm service area, remote/on-site availability, charges and data-handling procedures before publication.
 
-Do not advertise component replacement, specialist electronics repair, or data recovery as established services. Confirm service location, remote/on-site availability, charges, data-handling procedures, and support boundaries before publication.
+## 8. Sector content principles
 
-Consultation topics must remain within demonstrated team competence and be defined per engagement.
+- **Retail, wholesale and distribution:** product discovery, online catalogues, order enquiries, sales-data workflows, reporting and supported system integrations. Do not present Thamana POS as available.
+- **Agriculture and agribusiness:** organisation websites, information capture, administration workflows and communications. Do not imply Mkulima is ready or that every agricultural problem requires custom software.
+- **Professional and business services:** lead capture, professional websites, appointment/enquiry workflows, document generation, client follow-up and tool integration.
+- **Hospitality and food services:** later focused expansion; suitable enquiries may still be considered. Do not make this a primary vertical until product and workflow readiness is validated.
 
-## 6. Sector content principles
+## 9. Proof, trust and public claims
 
-### Retail, wholesale and distribution
+Use only evidence that can be verified:
+- Real demonstrations, labelled accurately.
+- Screenshots of functioning work, not invented interface mockups.
+- Accurate descriptions of team responsibilities and delivery process.
+- Team profiles only with approval.
+- Client work, testimonials and outcomes only with permission and evidence.
 
-Use examples such as product discovery, online catalogues, order enquiries, stock/sales data workflows, repetitive reporting, and disconnected payment or business systems. Do not present the unfinished Thamana POS as available.
+If there is limited client work, use labelled internal demonstrations rather than fabricated case studies. Never invent customer names, logos, metrics, partnerships, product users, launch dates or guaranteed outcomes.
 
-### Agriculture and agribusiness
+## 10. Voice and visual identity
 
-Recognise the diversity of farmers, cooperatives, aggregators, buyers, and service providers. Possible current service relevance includes organisation websites, information capture, administration workflows, communications, and supported integrations. Do not imply that Mkulima is ready or that every agricultural problem calls for a custom app.
+Writing: clear, direct, specific and human. Explain outcomes before mechanisms. Be confident about current capabilities and precise about boundaries. Avoid generic agency language and unsupported superlatives.
 
-### Professional and business services
+Visual: retain the approved Thamana identity—Obsidian Black (#0A0A0A), Graphite (#1A1A1A), Soft Platinum (#E5E7EB) and Electric Cyan (#00C2FF). Keep cyan restrained. Use the official logo assets and preserve the existing visual direction.
 
-Use examples such as lead capture, professional websites, appointment or enquiry workflows, document generation, client follow-up, and connecting existing tools.
+## 11. Decisions required before public launch
 
-### Hospitality and food services
+- Approve final homepage headline and positioning.
+- Confirm service names, exact deliverables and exclusions.
+- Verify M-Pesa/eTIMS integration routes the team can support.
+- Confirm delivery, handover and support process.
+- Approve public team profiles and roles.
+- Confirm contact channels, enquiry ownership and response expectations.
+- Confirm each product's owner, public description, maturity and CTA.
+- Identify demonstrable work that can be shown publicly.
+- Confirm hosting, maintenance, privacy, analytics and form-data handling.
 
-Do not make this a primary sector landing page or core campaign until the POS and relevant workflows are validated. Suitable website, automation, and integration enquiries may still be considered.
+## 12. Content readiness gate
 
-## 7. Product portfolio presentation
-
-Products must be presented separately from client services. Each public product entry needs:
-- Name.
-- Purpose and problem addressed.
-- Intended audience.
-- Current maturity: concept, prototype, in development, pilot, or released.
-- What a visitor can actually do now.
-- Next step or call to action.
-
-Do not infer product purpose from its name. Product descriptions and maturity must be verified with the relevant project owner before publication. Thamana POS is known to be in development and incomplete. Mkulima is a proposed agricultural platform direction, not a confirmed launched product.
-
-## 8. Proof and trust
-
-Use evidence that can be verified:
-- Real demonstrations with clear labels.
-- Screenshots or short walkthroughs of functioning work.
-- Accurate descriptions of the team's process and responsibilities.
-- Named team members only with approval.
-- Client work, testimonials, and outcomes only with permission and evidence.
-
-If there is limited client work to show, use carefully labelled internal demonstrations rather than fabricated case studies or inflated claims.
-
-## 9. Voice and writing rules
-
-- Clear, direct, specific, and human.
-- Explain business outcomes before technical mechanisms.
-- Use technical terms when they clarify the offer, then explain them.
-- Be confident about current capabilities and precise about boundaries.
-- Avoid generic agency language, unsupported superlatives, and guaranteed results.
-- Do not foreground the team's learning curve as a sales proposition; demonstrate responsible scoping and validation instead.
-
-## 10. Decisions still required before design approval
-
-1. Approve the final positioning statement and homepage headline; the brand tagline is established by the supplied board.
-2. Confirm final service names and public descriptions.
-3. Verify exact M-Pesa and eTIMS integration routes the team has used or is prepared to support.
-4. Confirm the team's delivery and support process.
-5. Approve public team profiles and role descriptions.
-6. Confirm business contact channels and enquiry ownership.
-7. Verify product descriptions, owners, maturity, and public calls to action.
-8. Identify demonstrable work that can be shown publicly.
-9. Confirm hosting, maintenance, privacy, and analytics positions.
-
-## 11. Content readiness gate
-
-The website may move into visual design when the core positioning, service descriptions, sector priorities, product portfolio treatment, and conversion paths are approved. Individual product pages and detailed case studies can remain deferred until their source information and evidence are ready.
+Proceed to visual design when the company positioning, service descriptions, sector priorities, product treatment and conversion paths are approved. Detailed product pages, case studies and Insights can be deferred until source information and evidence are ready.
