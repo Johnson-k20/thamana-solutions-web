@@ -143,7 +143,7 @@ The current capabilities should be grouped into four customer-facing service fam
 
 **Purpose:** Help individuals and businesses establish or improve their presence online.
 
-**Current capability basis:** Personal websites, portfolio websites, business websites, and e-commerce websites.
+**Current capability basis:** Personal websites, portfolio websites, business websites, and e-commerce websites. The team reports confidence in implementing checkout flows within agreed e-commerce projects.
 
 **Potential deliverables, subject to project scope:**
 - Website planning and page structure.
@@ -151,13 +151,23 @@ The current capabilities should be grouped into four customer-facing service fam
 - Content and media integration supplied or approved by the client.
 - Contact and enquiry pathways.
 - Product and catalogue presentation for e-commerce projects.
+- Cart and checkout implementation.
+- Third-party service integrations through documented APIs. Examples under consideration include M-Pesa payment services and eTIMS-related services.
 - Agreed launch and handover support.
+
+**Integration approach and boundaries:**
+- The team's primary integration approach is to work with existing third-party services and their APIs, rather than assume direct provider-level integration.
+- Feasibility depends on API access, provider approval, credentials, documentation, account eligibility, subscription terms, and the client's configuration.
+- M-Pesa and eTIMS should be scoped as separate integrations; do not imply that every provider, business, or eTIMS workflow is automatically supported.
+- eTIMS-related work must use an applicable KRA-recognised route or supported provider/API. Thamana must not imply that it is itself a KRA-certified eTIMS product or provider unless that status is independently established.
+- Integration testing, failure handling, reconciliation, security, and ongoing maintenance must be agreed before delivery.
 
 **Scope dependencies to confirm per project:**
 - Number and complexity of pages.
 - Content writing, photography, branding, and other supplied assets.
 - E-commerce catalogue size and product variations.
-- Payment provider and fulfilment requirements.
+- Payment provider, checkout, settlement, and fulfilment requirements.
+- Required third-party APIs, access permissions, provider terms, and integration costs.
 - Hosting, domain, email, maintenance, and update responsibilities.
 - Accessibility, SEO, analytics, and performance requirements.
 
