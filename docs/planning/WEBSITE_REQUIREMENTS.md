@@ -62,7 +62,7 @@ Do not invent a public email, phone number, WhatsApp link, physical address, ser
 
 ## 6. Website example / digital experiences
 
-The website example shown in the supplied brand identity / agency material is to be classified under **Services → Digital Experiences** as a concept demonstration or selected work. Confirm the exact URL, originating files, asset rights and permission to display before making it a public portfolio entry. Do not describe it as a client project unless that is accurate and supported. Do not classify it as a product unless it is confirmed to be a separately owned product.
+The website example shown in the founder-supplied Thamana brand identity presentation is to be classified under **Services → Digital Experiences** as a concept demonstration or selected work. Confirm the exact URL, originating files, asset rights and permission to display before making it a public portfolio entry. Do not describe it as a client project unless that is accurate and supported. Do not classify it as a product unless it is confirmed to be a separately owned product.
 
 ## 7. Visual design requirements
 
