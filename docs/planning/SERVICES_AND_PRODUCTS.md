@@ -57,14 +57,17 @@ The exact format should be established: for example, business technology discove
 
 **Current scope to validate:**
 - Desktop and laptop computer inspection and diagnosis.
-- Routine computer maintenance and troubleshooting.
-- Operating system and software-related maintenance where appropriate.
-- Basic hardware checks and maintenance within the technician's competence.
-- Advice on upgrades or replacement options.
+- Operating system installation, configuration, and troubleshooting.
+- Software installation, configuration, and troubleshooting.
+- Routine software maintenance and general computer troubleshooting.
+- Basic hardware checks to help identify possible faults.
+- Advice on likely next steps, including referral for component-level repair where appropriate.
+
+The current reported strength is diagnostics, software maintenance, and troubleshooting. Component replacement, upgrades, specialist electronics repair, and data recovery are not established capabilities and must not be advertised as standard services.
 
 This capability is currently identified with an individual team member, rather than independently verified as a team-wide service. Public copy should therefore describe the service accurately and identify the responsible technician or delivery arrangement where appropriate.
 
-Before offering specific repair work, confirm supported device types, fault categories, parts sourcing, data backup and privacy procedures, service location, on-site or workshop availability, labour and diagnostic charges, turnaround expectations, and warranty boundaries. Do not imply that all component-level repairs, data recovery, or specialist electronics repairs are supported.
+Before offering specific support, confirm supported device types, fault categories, data backup and privacy procedures, service location, on-site or workshop availability, labour and diagnostic charges, turnaround expectations, and warranty boundaries.
 
 ## 3. Product development: Thamana POS
 
