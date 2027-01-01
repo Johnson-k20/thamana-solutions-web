@@ -84,7 +84,7 @@ Projects identified by the founder:
 | Unfettered | Name identified as an internal software project | Purpose, audience, functionality, status, release plan |
 | Echoes | Name identified as an internal software project | Purpose, audience, functionality, status, release plan |
 | Uelewa | Name identified as an internal software project | Purpose, audience, functionality, status, release plan |
-| Mkulima | Name identified as an internal software project | Purpose, audience, functionality, status, release plan |
+| Mkulima | Proposed platform connecting smallholder farmers with buyers using data-driven expected-yield/harvest estimates and buyer alerts; not confirmed as built or launched | Validate users, crop/geography, data/model, workflow, trust, release scope, and business model; see [Mkulima Product Direction](MKULIMA_PRODUCT_DIRECTION.md) |
 | Thamana POS | Proprietary POS under development | Scope, implemented features, pilot readiness, release plan |
 
 Do not infer what a product does from its name. Each should have a separate product brief before it receives a detailed public listing.
