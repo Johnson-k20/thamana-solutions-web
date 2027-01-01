@@ -1,121 +1,171 @@
 # Thamana Solutions — Website Requirements
 
-**Status:** Discovery brief aligned to founder direction  
-**Purpose:** Define the website's business goals, audiences, information hierarchy, and functional requirements before design.
+**Status:** Discovery requirements aligned to current company direction  
+**Purpose:** Define website goals, audiences, information architecture, content and functional acceptance criteria.
 
 ## 1. Primary purpose
 
-The website should present Thamana as a technology partner that helps small and medium-sized businesses take their next step. It should explain how Thamana can improve business efficiency, digital capability, and service delivery through practical solutions.
+Present Thamana as a technology partner helping small and medium-sized businesses improve operations, digital presence and service delivery through practical, appropriately scoped solutions.
 
-It should also introduce Thamana's separate commitment to originating software with wider educational, community, and long-term human value.
+The website must also introduce Thamana's separate portfolio of original software initiatives. Visitors must understand the difference between services they can engage Thamana to deliver and products that Thamana is independently developing.
 
-The website must achieve both purposes without confusing visitors about what Thamana currently sells and what it is independently building.
+## 2. Message hierarchy
 
-## 2. Recommended message hierarchy
+1. Primary commercial proposition: help SMEs improve how they operate and take practical next steps with technology.
+2. Current services: websites/e-commerce, workflow automation, software development, supported integrations and bounded technical support.
+3. Relationship proposition: understand needs, define scope, implement and test, then agree on handover and any ongoing support.
+4. Original software: distinct Thamana-originated initiatives with their own purposes and audiences.
+5. Product maturity: concept, prototype, early development, in development, pilot or released—used accurately.
 
-The recommended hierarchy is:
+The homepage leads with business enablement. Products have a prominent but separate place in the information architecture.
 
-1. **Primary commercial proposition:** Help SMEs improve how they operate and take their next step through appropriate technology.
-2. **Current services:** Websites (personal through e-commerce), simple automation, integrations, consultations, and hardware maintenance, with scope boundaries clearly defined.
-3. **Relationship proposition:** Thamana can help assess needs, recommend a practical next step, implement it, and support appropriate ongoing improvements.
-4. **Original software initiative:** A distinct portfolio of Thamana-originated projects intended to educate, connect, and create enduring community value.
-5. **Product maturity:** Clearly identify released, pilot, in-development, and exploratory projects.
+## 3. Audiences and sector priorities
 
-The homepage should lead with the business-enablement proposition because SMEs are the primary commercial audience. The original software portfolio should have a prominent but distinct place in the site architecture. Do not make both pillars compete for the same hero message.
+**Primary audience:** SME owners and decision-makers.
 
-## 3. Audience groups and sector priorities
+Initial sector priorities:
+1. Retail, wholesale and distribution.
+2. Agriculture and agribusiness.
+3. Professional and business services.
 
-The initial commercial focus is three sector groups, in this sequence:
+Hospitality and food services are a later go-to-market focus, not an absolute exclusion from suitable enquiries.
 
-1. **Retail, wholesale and distribution**
-2. **Agriculture and agribusiness**
-3. **Professional and business services**
+Secondary audiences include individuals/organisations seeking websites and the distinct user communities for each original product. Do not assume product audiences or commercial models are interchangeable.
 
-**Hospitality and food services** are a later expansion area. This is a go-to-market priority, not an exclusion: Thamana may still consider suitable hospitality enquiries when the requested work fits current capabilities, but should not position hospitality as a primary vertical until its readiness criteria are met.
+## 4. Information architecture
 
-The priority sectors are explored in [Sector Focus](SECTOR_FOCUS.md). Website content should speak to the problems and workflows of real customer profiles within these sectors, rather than merely displaying a row of industry names.
+### Primary navigation
+- Home
+- Services
+- Products
+- About
+- Contact
 
-### Primary: SME owners and decision-makers
+### Secondary / deferred
+- Work / Demonstrations: publish only when verified work or clearly labelled internal demonstrations are available.
+- Insights: optional; do not launch an empty or unmaintained content section.
 
-Likely needs:
-- Improve business efficiency or service delivery.
-- Establish or improve a digital presence.
-- Replace a manual process with a simple digital workflow.
-- Connect existing tools.
-- Get technical guidance before committing to a solution.
-- Maintain business hardware.
+### Page responsibilities
 
-Desired journey: understand the business problem Thamana addresses → recognise a relevant sector-specific challenge → identify an appropriate service → see credible evidence and delivery boundaries → make an enquiry or request a consultation.
+**Home**
+- Explain who Thamana helps and the business value.
+- Lead with the established brand signature: “Intelligent Solutions. Lasting Impact.”
+- Summarise services and initial sector relevance.
+- Explain the engagement approach.
+- Introduce original products separately.
+- Provide a clear business enquiry CTA.
 
-### Secondary: Individuals and organisations seeking web services
+**Services**
+- Present four service families: Digital Experiences; Business Automation; Software and Systems Integration; Technical Support and Consultation.
+- Explain deliverables, suitable use cases, dependencies, exclusions and enquiry route.
+- Avoid unsupported claims about scale, integrations or outcomes.
 
-Likely needs include personal websites, portfolios, business websites, and e-commerce websites.
+**Products**
+- Explain that these are Thamana's independently developed software initiatives, not client services.
+- Feature Unfettered, Uelewa, Echoes, Mkulima and Thamana POS with accurate descriptions and maturity labels.
+- Present Unfettered as one family with two distinct experiences: Unfettered Creative and Unfettered Kenya.
+- Use one portfolio page for initial release. Create individual product pages only when content, evidence and user actions justify them.
+- Never imply concepts or prototypes are released products.
 
-Desired journey: identify the appropriate website service → understand the likely scope and required inputs → view relevant work or demonstrations → enquire.
+**About**
+- Explain company purpose, approach and team.
+- Communicate ambition without implying a mature enterprise consultancy.
+- Use team names, titles and biographies only after approval.
 
-### Product-community audiences
+**Contact**
+- Provide a clear business enquiry path.
+- Provide a separate product/community enquiry path only if the team can manage it.
+- State confirmed channels and service availability; do not invent response-time promises.
 
-The audiences for Unfettered, Echoes, Uelewa, Mkulima, and other internal projects must be defined individually. Do not assume they share one user group or one commercial model.
+## 5. Product portfolio requirements
 
-Desired journey: understand the purpose of a particular project → understand its current maturity → discover how to follow, participate, support, or use it, depending on what is actually available.
+Each product entry must include:
+- Name and concise, specific purpose.
+- Intended audience/beneficiary.
+- Accurate maturity label.
+- Evidence appropriate to the stage (real screenshot/demo or explicitly labelled concept visual).
+- A CTA that is genuinely supported.
 
-## 4. Proposed information architecture
+Current baseline:
+- **Unfettered:** two distinct Base44 prototypes; Creative/Literary and Kenya cultural archive experiences. Not released.
+- **Uelewa:** working prototype; financial and civic literacy learning direction. Full production backend/service operation not verified.
+- **Echoes:** voice-first personal memory/reflection direction; early foundation/refactor, not released.
+- **Mkulima:** agricultural market-connection concept with proposed expected-harvest intelligence; field validation required.
+- **Thamana POS:** lightweight offline-first POS; in development and incomplete, not for production use.
 
-This is a starting proposal for validation, not a locked sitemap:
+The portfolio register is the source of truth for fuller descriptions and governance requirements. Update it before changing public copy.
 
-- **Home** — business proposition, key services, delivery approach, selected work/evidence, and a concise introduction to the original software initiative.
-- **Services** — websites, simple automation, integrations, consultations, and hardware maintenance. Pages or sections should describe deliverables, scope, dependencies, and enquiry paths.
-- **Products / Our Projects** — Thamana-originated software, with individual project pages only where sufficient verified information exists.
-- **About** — company purpose, approach, team, and the relationship between the two strategic pillars.
-- **Work / Demonstrations** — verified client work where available, separated from internal concepts, prototypes, and experiments.
-- **Insights** — optional; publish only when the team can maintain useful, accurate material.
-- **Contact** — clear enquiry routes for business services and product/community questions.
+## 6. Functional requirements
 
-The final sitemap should be lean. Do not create empty pages just to make the company appear larger.
+### Navigation and content
+- Responsive navigation and layouts across mobile, tablet and desktop.
+- Clear separation of Services and Products in navigation and page content.
+- Functional internal links, CTAs and route handling.
+- Product status labels visible and understandable.
+- No dead links, placeholder copy or empty navigation destinations.
 
-## 5. Content and evidence requirements
+### Enquiry forms
+- Accessible form labels, validation and useful error states.
+- Clear success/failure feedback.
+- Spam mitigation appropriate to traffic and risk.
+- Secure transport and appropriate storage/forwarding of submissions.
+- Collect only information needed to respond.
+- Confirm form recipient, ownership and retention before launch.
+- Do not claim a submission succeeded if the backend/email delivery failed.
 
-Required content:
-- Approved company description, mission, vision, and positioning.
-- Accurate descriptions of current services and their scope.
-- Individual product/project summaries with purpose, audience, status, and next step.
-- Team information approved for public use.
-- Verified work samples and demonstrations, labelled accurately.
-- Clear explanation of how an enquiry or consultation works.
+### SEO and sharing
+- Unique page titles and meta descriptions.
+- Canonical URLs.
+- Open Graph/social sharing metadata.
+- XML sitemap and appropriate robots directives.
+- Semantic headings and crawlable page content.
+- Descriptive image alt text; decorative images appropriately hidden from assistive technology.
+- Structured data only where accurate and useful.
+- No indexing of staging, preview or private routes.
 
-Prohibited without evidence:
-- Invented client names, logos, testimonials, case studies, metrics, or outcomes.
-- Claims of guaranteed growth or efficiency gains.
-- Claims that unfinished products are generally available.
-- Unsupported statements about integrations, response times, warranties, or service coverage.
+### Performance and accessibility
+- Optimised images, fonts and scripts.
+- Avoid unnecessary animation and oversized assets.
+- Semantic HTML, keyboard operation and visible focus states.
+- Appropriate colour contrast and reduced-motion support.
+- Responsive text sizing and touch targets.
+- Useful 404 and error states.
 
-## 6. Functional requirements to assess
-
-- Responsive navigation and layouts.
-- Separate, appropriate enquiry paths for business services and original software projects.
-- Accessible contact form with validation and useful error states.
-- Confirmed email and other contact channels.
-- Search-engine metadata, social sharing metadata, canonical URLs, sitemap, and robots directives.
-- Analytics with an agreed privacy approach.
-- Performance-conscious assets and interactions.
-- Keyboard navigation, visible focus states, semantic markup, and appropriate colour contrast.
-- Clear handling of unavailable pages and form failures.
+### Privacy and security
+- HTTPS in production.
+- Document how contact form data is handled.
+- Analytics only under an agreed privacy approach.
+- No secrets or service credentials in client-side code.
+- Establish update, backup and incident ownership for the production site.
 
 ## 7. Conversion requirements
 
-The primary conversion should be a qualified business enquiry or consultation request. Product-related actions should depend on each project's actual status: learn more, follow progress, join a pilot, contribute, or use the product only where those actions genuinely exist.
+Primary conversion: qualified business enquiry or consultation request.
 
-Contact details, response-time promises, service areas, and WhatsApp links must be confirmed before publication.
+Secondary conversion: a product-specific action only when supported by actual maturity and operational capacity—for example, learn more, follow progress, contribute, request a pilot or use a released product.
 
-## 8. Acceptance criteria
+WhatsApp links, phone numbers, email addresses, contact hours and service locations must be confirmed before publication.
 
-The website is not ready for release until:
+## 8. Content governance
 
-- The approved company and brand positioning is reflected consistently.
-- The distinction between services and internal products is clear.
-- All public claims and product statuses are verified.
-- Every navigation item, CTA, and form works.
-- Mobile, tablet, and desktop layouts are reviewed.
-- Accessibility, SEO, and performance checks are completed.
+- Every factual claim must have an accountable source/owner.
+- Product descriptions and maturity labels must agree with the product register.
+- Client logos, case studies, testimonials and results require evidence and permission.
+- Distinguish internal experiments from client deliverables.
+- Do not publish unverified product capabilities or speculative launch dates.
+- Review content whenever service capability, product maturity or contact arrangements change.
+
+## 9. Release acceptance criteria
+
+The website is ready for production only when:
+- Approved company positioning and brand assets are applied consistently.
+- Services and original products are clearly distinguished.
+- All product descriptions and maturity labels are verified.
+- Every navigation item, CTA and form works end-to-end.
+- Form delivery, failure handling and data ownership are tested.
+- Mobile, tablet and desktop layouts are reviewed.
+- Accessibility, SEO and performance checks are completed.
 - Production build and route behaviour are tested on the actual hosting environment.
-- Analytics, privacy, and contact-data handling decisions are documented.
+- HTTPS, domain, canonical URLs, sitemap and robots directives are correct.
+- Privacy, analytics, backup, maintenance and incident ownership are documented.
+- No placeholder content, broken links or misleading claims remain.
