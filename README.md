@@ -18,11 +18,12 @@ Start with:
 
 1. [Company blueprint](docs/planning/THAMANA_COMPANY_BLUEPRINT.md)
 2. [Business model](docs/planning/BUSINESS_MODEL.md)
-3. [Services and products](docs/planning/SERVICES_AND_PRODUCTS.md)
-4. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
-5. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
-6. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
-7. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
+3. [Sector focus](docs/planning/SECTOR_FOCUS.md)
+4. [Services and products](docs/planning/SERVICES_AND_PRODUCTS.md)
+5. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
+6. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
+7. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
+8. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
 
 ## Working principles
 
