@@ -23,7 +23,7 @@ The public website has two distinct pillars:
 
 The primary commercial audience is small and medium-sized businesses. Lead the homepage with the Services proposition. Give Products a clear, substantial and separate place; do not present the two pillars as interchangeable.
 
-The website example shown in the earlier agency/flyer material is a website-development demonstration. Classify it under **Services → Digital Experiences** as a concept demonstration or selected work, subject to verification of its URL, ownership, source assets and public-display permission. Do not place it in the independent Products portfolio unless evidence establishes that it is a separately owned Thamana product. Never label an internal concept as client work.
+The website example shown in the founder-supplied Thamana brand identity presentation is a website-development demonstration. Classify it under **Services → Digital Experiences** as a concept demonstration or selected work, subject to verification of its URL, ownership, source assets and public-display permission. Do not place it in the independent Products portfolio unless evidence establishes that it is a separately owned Thamana product. Never label an internal concept as client work.
 
 ## 3. Core visual direction
 
