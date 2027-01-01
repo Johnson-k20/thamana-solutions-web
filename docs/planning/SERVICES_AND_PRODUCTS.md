@@ -53,9 +53,18 @@ The exact format should be established: for example, business technology discove
 
 ### E. Hardware maintenance
 
-**Reported capability:** Hardware maintenance.
+**Reported capability:** Computer and PC maintenance, based on the ICT training and practical capability of a team member.
 
-Define which devices and repairs are supported, whether support is on-site or workshop-based, service locations, parts and labour terms, turnaround expectations, data-handling procedures, and warranty boundaries.
+**Current scope to validate:**
+- Desktop and laptop computer inspection and diagnosis.
+- Routine computer maintenance and troubleshooting.
+- Operating system and software-related maintenance where appropriate.
+- Basic hardware checks and maintenance within the technician's competence.
+- Advice on upgrades or replacement options.
+
+This capability is currently identified with an individual team member, rather than independently verified as a team-wide service. Public copy should therefore describe the service accurately and identify the responsible technician or delivery arrangement where appropriate.
+
+Before offering specific repair work, confirm supported device types, fault categories, parts sourcing, data backup and privacy procedures, service location, on-site or workshop availability, labour and diagnostic charges, turnaround expectations, and warranty boundaries. Do not imply that all component-level repairs, data recovery, or specialist electronics repairs are supported.
 
 ## 3. Product development: Thamana POS
 
