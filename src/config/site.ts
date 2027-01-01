@@ -13,4 +13,4 @@ export const siteConfig = {
   ],
 } as const;
 
-export const isProductionIndexable = Boolean(siteConfig.url);
+export const isProductionIndexable = /^https:\/\//i.test(siteConfig.url);
