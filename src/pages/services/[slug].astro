@@ -2,10 +2,37 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageIntro from "@/components/PageIntro.astro";
 import { services } from "@/data/services";
+import ContactSection from "@/components/ContactSection.astro";
 export function getStaticPaths(){return services.map((service)=>({params:{slug:service.slug},props:{service}}));}
 const {service}=Astro.props;
+const isDigitalExperiences = service.slug === "digital-experiences";
 ---
 <BaseLayout title={service.seoTitle} description={service.seoDescription}>
-<PageIntro eyebrow="THAMANA SERVICES" title={service.title} description={service.summary}/>
-<section class="content-section container"><div class="two-column"><div class="prose"><p class="lead">{service.intro}</p><h2>What this can help improve</h2><ul>{service.outcomes.map((item)=><li>{item}</li>)}</ul><h2>Potential deliverables</h2><ul>{service.deliverables.map((item)=><li>{item}</li>)}</ul></div><aside class="detail-panel"><h2>Scope and dependencies</h2><ul>{service.boundaries.map((item)=><li>{item}</li>)}</ul><a class="button" href={"/contact/?service="+service.slug}>Discuss this service</a></aside></div></section>
+  <PageIntro eyebrow="THAMANA SERVICES" title={service.title} description={service.summary}/>
+  <section class="section detail-section">
+    <div class="container detail-layout">
+      <div class="detail-main">
+        <p class="lead">{service.intro}</p>
+        <h2>What this can help improve</h2>
+        <ul>{service.outcomes.map((item)=><li>{item}</li>)}</ul>
+        <h2>Potential deliverables</h2>
+        <ul>{service.deliverables.map((item)=><li>{item}</li>)}</ul>
+        {isDigitalExperiences && (
+          <div class="demonstration-note">
+            <p class="eyebrow">CONCEPT DEMONSTRATIONS</p>
+            <h2>See how an idea becomes a digital experience.</h2>
+            <p>We use selected internal website explorations to test how brand, content structure and responsive interfaces come together. These are labelled as concept demonstrations—not presented as commissioned client projects.</p>
+            <p class="form-note">A featured example will be added here once its original URL, assets and public-display permissions are confirmed.</p>
+          </div>
+        )}
+      </div>
+      <aside class="detail-aside">
+        <p class="eyebrow">SCOPE & DEPENDENCIES</p>
+        <h2>Clear boundaries make better work.</h2>
+        <ul>{service.boundaries.map((item)=><li>{item}</li>)}</ul>
+        <a class="button" href={"/contact/?service=" + service.slug}>Discuss this service <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </section>
+  <ContactSection title="Let's talk through the requirement." description="Share the outcome you want to achieve and the constraints we should account for."/>
 </BaseLayout>

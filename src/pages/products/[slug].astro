@@ -2,10 +2,32 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageIntro from "@/components/PageIntro.astro";
 import { products } from "@/data/products";
+import ContactSection from "@/components/ContactSection.astro";
 export function getStaticPaths(){return products.map((product)=>({params:{slug:product.slug},props:{product}}));}
 const {product}=Astro.props;
 ---
 <BaseLayout title={product.seoTitle} description={product.seoDescription}>
-<PageIntro eyebrow="THAMANA ORIGINAL PRODUCT" title={product.name} description={product.strapline}/>
-<section class="content-section container"><div class="two-column"><div class="prose"><span class="status-line">{product.maturity}</span><p class="lead">{product.summary}</p><h2>What it is exploring</h2><p>{product.description}</p>{product.slug==="unfettered"&&<div class="card-grid"><article class="content-card"><h3><a href="/products/unfettered/creative/">Unfettered Creative</a></h3><p>A digital literary salon and home for creative and intellectual work.</p></article><article class="content-card"><h3><a href="/products/unfettered/kenya/">Unfettered Kenya</a></h3><p>A living archive concept for contemporary Kenyan cultural memory.</p></article></div>}<p><a class="text-link" href="/products/">Back to all products →</a></p></div><aside class="detail-panel"><h2>Who it is for</h2><p>{product.audience}</p><h2>Current stage</h2><p>{product.maturityNote}</p><p class="form-note">This page describes the current product direction. It does not promise access to an unreleased application.</p></aside></div></section>
+  <PageIntro eyebrow="THAMANA ORIGINAL PRODUCT" title={product.name} description={product.strapline}/>
+  <section class="section detail-section">
+    <div class="container detail-layout">
+      <div class="detail-main">
+        <span class="status-line">{product.maturity}</span>
+        <p class="lead">{product.summary}</p>
+        <h2>What it is exploring</h2>
+        <p>{product.description}</p>
+        {product.slug==="unfettered" && (
+          <div class="experience-links">
+            <article><p class="eyebrow">01 / LITERARY & CREATIVE</p><h3><a href="/products/unfettered/creative/">Unfettered Creative ↗</a></h3><p>A digital literary salon and home for creative and intellectual work.</p></article>
+            <article><p class="eyebrow">02 / CULTURAL MEMORY</p><h3><a href="/products/unfettered/kenya/">Unfettered Kenya ↗</a></h3><p>A living archive concept for contemporary Kenyan cultural memory and everyday life.</p></article>
+          </div>
+        )}
+      </div>
+      <aside class="detail-aside">
+        <p class="eyebrow">INTENDED AUDIENCE</p><p>{product.audience}</p>
+        <p class="eyebrow">CURRENT STAGE</p><p>{product.maturityNote}</p>
+        <p class="form-note">This page describes the current product direction. It does not promise access to an unreleased application.</p>
+      </aside>
+    </div>
+  </section>
+  <ContactSection eyebrow="PRODUCT ENQUIRIES" title="Want to know more about this project?" description="Contact Thamana with questions about its direction or development."/>
 </BaseLayout>
