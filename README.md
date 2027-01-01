@@ -21,11 +21,12 @@ Start with:
 3. [Sector focus](docs/planning/SECTOR_FOCUS.md)
 4. [Services and products](docs/planning/SERVICES_AND_PRODUCTS.md)
 5. [Mkulima product direction](docs/planning/MKULIMA_PRODUCT_DIRECTION.md)
-6. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
-7. [Website content strategy](docs/planning/WEBSITE_CONTENT_STRATEGY.md)
-8. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
-9. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
-10. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
+6. [Original product portfolio register](docs/planning/PRODUCT_PORTFOLIO_REGISTER.md)
+7. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
+8. [Website content strategy](docs/planning/WEBSITE_CONTENT_STRATEGY.md)
+9. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
+10. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
+11. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
 
 ## Working principles
 
