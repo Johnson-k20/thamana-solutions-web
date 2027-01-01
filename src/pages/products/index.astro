@@ -1,10 +1,17 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageIntro from "@/components/PageIntro.astro";
-import ProductCard from "@/components/ProductCard.astro";
+import ProductRows from "@/components/ProductRows.astro";
 import { products } from "@/data/products";
+import ContactSection from "@/components/ContactSection.astro";
 ---
 <BaseLayout title="Original Software Products & Initiatives | Thamana" description="Explore Thamana's original software initiatives in culture, creativity, practical learning, personal memory, agriculture and business operations.">
-<PageIntro eyebrow="THAMANA ORIGINALS" title="Building beyond client solutions." description="We also build independent digital products addressing challenges in knowledge, creativity, culture, personal reflection, agriculture and business operations. Each project has its own purpose, audience and stage of development."/>
-<section class="content-section container"><div class="card-grid card-grid-three">{products.map((product)=><ProductCard product={product}/>)}</div><p class="form-note" style="margin-top:28px">These initiatives are at different stages. A product's appearance here does not mean it is publicly released or available for production use.</p></section>
+  <PageIntro eyebrow="THAMANA ORIGINALS" title="Building beyond client solutions." description="We also build independent digital products addressing challenges in knowledge, creativity, culture, personal reflection, agriculture and business operations. Each project has its own purpose, audience and stage of development."/>
+  <section class="section products-section">
+    <div class="container">
+      <ProductRows products={products}/>
+      <p class="portfolio-note">These initiatives are at different stages. A product's appearance here does not mean it is publicly released or available for production use.</p>
+    </div>
+  </section>
+  <ContactSection eyebrow="PRODUCT CONVERSATIONS" title="Interested in one of these initiatives?" description="Ask about its direction, current stage or ways to follow its progress."/>
 </BaseLayout>

@@ -1,8 +1,29 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageIntro from "@/components/PageIntro.astro";
+import TeamSection from "@/components/TeamSection.astro";
+import ContactSection from "@/components/ContactSection.astro";
 ---
 <BaseLayout title="About Thamana Solutions | Our Purpose and Approach" description="Learn about Thamana Solutions, a growing technology company focused on practical business solutions and original software with lasting value.">
-<PageIntro eyebrow="ABOUT THAMANA" title="Practical progress. Wider purpose." description="Thamana is a growing technology company building practical solutions for businesses while developing original software intended to educate, connect and serve communities over time."/>
-<section class="content-section container"><div class="two-column"><div class="prose"><h2>Two connected ambitions</h2><p>We help small and medium-sized businesses improve how they operate, serve customers and use technology. That work calls for listening carefully, understanding constraints and choosing solutions appropriate to the problem.</p><p>Alongside client services, we originate independent software projects. These initiatives explore knowledge, creativity, culture, personal memory, agriculture and business operations. Each has its own audience and development path.</p></div><aside class="detail-panel"><h2>How we approach the work</h2><ul><li>Understand the people and problem before choosing technology.</li><li>Define scope, dependencies and what success means.</li><li>Build and test against agreed requirements.</li><li>Document the result and define support responsibilities.</li><li>Learn from evidence and improve deliberately.</li></ul></aside></div></section>
+  <PageIntro eyebrow="ABOUT THAMANA" title="Practical progress. Wider purpose." description="Thamana builds practical technology for businesses while developing original software intended to educate, connect and serve communities over time."/>
+  <section class="section about-pillars">
+    <div class="container">
+      <div class="section-heading">
+        <div><p class="eyebrow">TWO CONNECTED AMBITIONS</p><h2>One company. Two distinct ways of creating value.</h2></div>
+        <p>Our work spans immediate business needs and longer-term software initiatives. They share a belief in useful technology, but they serve different audiences and are managed as separate efforts.</p>
+      </div>
+      <div class="pillar-grid">
+        <article><span class="small-index">01 / SERVICES</span><h3>Business enablement</h3><p>We help small and medium-sized businesses improve how they operate, serve customers and use technology through appropriately scoped digital services.</p><a class="text-link" href="/services/">Explore services →</a></article>
+        <article><span class="small-index">02 / PRODUCTS</span><h3>Original software</h3><p>We originate independent products exploring knowledge, creativity, cultural memory, personal reflection, agriculture and business operations.</p><a class="text-link" href="/products/">Explore products →</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="section approach-section">
+    <div class="container">
+      <div class="section-heading"><div><p class="eyebrow">OUR APPROACH</p><h2>Useful before impressive.</h2></div><p>We aim to understand the people and operating context before choosing a technical approach. Scope, dependencies and maintenance matter as much as the initial build.</p></div>
+      <div class="approach-copy"><p>We are a growing team with business, product and technology perspectives. We work to define what can be delivered responsibly, test against agreed requirements and improve through evidence.</p></div>
+    </div>
+  </section>
+  <TeamSection />
+  <ContactSection title="Have a problem worth working through?" description="Start with the context. We can explore whether our current services or product work are relevant to what you need."/>
 </BaseLayout>

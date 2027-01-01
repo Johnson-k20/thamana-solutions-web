@@ -1,0 +1,19 @@
+---
+import type { Service } from "@/data/services";
+interface Props { services: Service[]; }
+const { services } = Astro.props;
+---
+<div class="service-list">
+  {services.map((service, index) => (
+    <article class="service-row">
+      <span class="row-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+      <div class="service-row-copy">
+        <h3><a href={"/services/" + service.slug + "/"}>{service.title}</a></h3>
+        <p>{service.summary}</p>
+      </div>
+      <a class="row-action" href={"/services/" + service.slug + "/"} aria-label={"Explore " + service.title}>
+        <span>Explore service</span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </article>
+  ))}
+</div>

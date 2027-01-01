@@ -1,0 +1,25 @@
+---
+import { team } from "@/data/team";
+---
+<section class="section team-section" aria-labelledby="team-heading">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">THE PEOPLE BEHIND THAMANA</p>
+        <h2 id="team-heading">Different perspectives. A shared direction.</h2>
+      </div>
+      <p>Thamana is built by a team working across business, product and technology. We bring those perspectives together around practical problems worth solving.</p>
+    </div>
+    <div class="team-list">
+      {team.map((member, index) => (
+        <article class="team-member">
+          <span class="team-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+          <div>
+            <h3>{member.name}</h3>
+            <p>{member.role}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

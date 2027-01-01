@@ -2,8 +2,23 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageIntro from "@/components/PageIntro.astro";
 import { sectors } from "@/data/sectors";
+import ContactSection from "@/components/ContactSection.astro";
 ---
 <BaseLayout title="Sectors We Focus On | Thamana Solutions" description="Explore how Thamana's practical digital services relate to retail, wholesale, distribution, agriculture and professional services.">
-<PageIntro eyebrow="SECTOR FOCUS" title="Technology shaped around how work gets done." description="We begin with the operating realities of a business—not a preselected technology stack. Our initial focus is on three sectors where practical digital improvements can matter."/>
-<section class="content-section container"><div class="card-grid card-grid-three">{sectors.map((sector)=><article class="content-card"><p class="card-index">SECTOR</p><h3><a href={"/sectors/"+sector.slug+"/"}>{sector.title}</a></h3><p>{sector.summary}</p><a class="text-link" href={"/sectors/"+sector.slug+"/"}>Explore sector →</a></article>)}</div><p class="form-note" style="margin-top:28px">Hospitality and food services remain a later focused expansion area. Suitable enquiries may still be considered where the requested work fits current capabilities.</p></section>
+  <PageIntro eyebrow="SECTOR FOCUS" title="Technology shaped around how work gets done." description="We begin with the operating realities of a business—not a preselected technology stack. Our initial focus is on three sectors where practical digital improvements can matter."/>
+  <section class="section sectors-section">
+    <div class="container">
+      <div class="sector-list sector-list-page">
+        {sectors.map((sector,index)=>(
+          <article class="sector-row sector-row-page">
+            <span class="row-index">{String(index+1).padStart(2,"0")}</span>
+            <div class="sector-page-copy"><h2><a href={"/sectors/" + sector.slug + "/"}>{sector.title}</a></h2><p>{sector.summary}</p></div>
+            <a class="row-action" href={"/sectors/" + sector.slug + "/"}><span>Explore sector</span><span class="arrow" aria-hidden="true">↗</span></a>
+          </article>
+        ))}
+      </div>
+      <p class="sector-note">Hospitality and food services remain a later focused expansion area. Suitable enquiries may still be considered where the requested work fits our current capabilities.</p>
+    </div>
+  </section>
+  <ContactSection/>
 </BaseLayout>
