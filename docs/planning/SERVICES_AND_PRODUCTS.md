@@ -203,24 +203,36 @@ The current capabilities should be grouped into four customer-facing service fam
 
 **Purpose:** Build or connect digital systems to support a defined operational need.
 
-**Current capability basis:** Integrations and custom software work, with exact scope to be agreed.
+**Current capability basis:** The team reports that it can build standalone full-stack applications and backend services, as well as integrate supported third-party platforms and systems. Project complexity and production requirements must be assessed before commitments are made.
 
 **Potential deliverables, subject to technical assessment:**
-- Requirements discovery and solution scoping.
-- Small custom software components or applications where the team has the necessary capability.
+- Requirements discovery, technical planning, and solution scoping.
+- Standalone full-stack web applications.
+- Backend services and application APIs.
+- Database-backed application functionality.
+- Authentication and role-based access where required and within the agreed scope.
 - Integration between supported platforms and services.
 - Data exchange or synchronisation where supported by the systems involved.
-- Testing, technical documentation, and handover.
+- Testing, technical documentation, deployment, and handover as agreed.
+
+**Engineering and operational boundaries:**
+- The team is continuing to develop its expertise in operating applications at higher user and traffic volumes, including concepts such as load balancing and horizontal scaling.
+- Do not represent high-traffic, high-availability, or enterprise-scale architecture as an established capability without evidence from design, testing, deployment, and operational experience.
+- For each project, assess expected usage, performance requirements, hosting constraints, security, backups, observability, recovery needs, and likely growth.
+- Start with an architecture appropriate to the expected workload, while avoiding unnecessary complexity. Define measurable thresholds and a scaling path rather than promising unlimited capacity.
+- Where requirements exceed the team's demonstrated experience, identify the gap early and consider specialist review or delivery support.
 
 **Scope dependencies to confirm per project:**
-- Business requirements and acceptance criteria.
+- Business requirements, acceptance criteria, and expected user journeys.
+- Application architecture, framework, and technical constraints.
 - Platform/API documentation and access.
-- Authentication and permission model.
-- Data ownership, privacy, security, and retention.
-- Hosting and deployment environment.
-- Ongoing maintenance and third-party platform changes.
+- Authentication, authorisation, and permission model.
+- Data ownership, privacy, security, backup, and retention.
+- Hosting, deployment, monitoring, and recovery environment.
+- Expected traffic, workload patterns, performance targets, and scaling requirements.
+- Ongoing maintenance, incident responsibility, and third-party platform changes.
 
-**Do not imply:** universal system compatibility, guaranteed third-party API availability, or that every custom software category is currently within the team's delivery capacity.
+**Do not imply:** universal system compatibility, guaranteed third-party API availability, unlimited capacity, high availability, or that every custom software category is currently within the team's delivery capacity.
 
 ### D. Technical Support and Consultation
 
