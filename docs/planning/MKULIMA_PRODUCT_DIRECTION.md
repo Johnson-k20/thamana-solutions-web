@@ -202,7 +202,63 @@ Offline-first or USSD access, digital payments, agricultural information, and br
 7. Test whether buyers find the alerts useful enough to act on.
 8. Define a minimum viable product only after the workflow and value are evidenced.
 
-## 12. Decisions still open
+## 11. Accessible agricultural regions and crop hypotheses
+
+The founder reports potential access to farms ranging from small to large across the following areas. This is an important starting advantage for field discovery, but access should not be confused with confirmed pilot participation, representative data, or buyer demand.
+
+### Rift Valley
+
+Potential access spans smallholder through larger farms. Initial crop interests identified are:
+- Maize.
+- Beans.
+- Potatoes.
+
+These crops should not be treated as one interchangeable forecasting problem. Each has different crop calendars, agronomic variables, harvest practices, storage characteristics, buyer markets, and data requirements. The first pilot should select a specific crop and bounded production area.
+
+### Eldoret and surrounding areas
+
+The initial crop emphasis is maize. This may offer a practical place to investigate a focused maize supply-forecasting workflow, subject to confirming farm access, planting and harvest calendars, production records, and buyers who need advance supply visibility.
+
+Eldoret sits within the broader Rift Valley agricultural context, so the team should avoid counting the two as wholly separate data populations without defining the actual counties, sub-counties, and production zones involved.
+
+### Central Kenya
+
+Potential access includes tea-growing areas and producers of export-oriented food crops. The exact crops, counties, value chains, and accessible farmer groups still need to be identified. Do not assume all export-oriented horticultural crops share the same production model or buyer requirements.
+
+Tea may require a different market and operational model from fresh horticultural produce. For example, the relevant buyer or institutional participant may be a factory, cooperative, processor, exporter, or aggregator rather than an individual wholesale buyer. This needs discovery before including tea in the same marketplace workflow.
+
+### Implications for pilot design
+
+- Treat the regions as potential field-access networks, not yet confirmed pilot sites.
+- Map access at county/sub-county level and identify the specific farms, farmer groups, cooperatives, and buyers willing to participate.
+- Record farm scale separately: smallholder, medium-scale, and larger commercial farms may provide different data quality, production patterns, and onboarding needs.
+- Keep the initial Mkulima target centred on smallholder farmers, while considering larger farms as possible supply participants, comparison cases, or anchor partners only where the product model supports this.
+- Select one crop and one bounded geography for the first forecasting experiment. Do not launch a single generic model for maize, beans, potatoes, tea, and horticultural crops.
+- Confirm the buyer side before building alerts: identify actual buyers, their required volumes, grades, locations, procurement lead times, and willingness to act on estimates.
+- Establish a data collection protocol and compare forecast quantities with actual harvests before presenting estimates as useful buyer intelligence.
+
+## 12. Recommended pilot selection logic
+
+The best first pilot is not automatically the crop with the largest acreage or the region with the most farms. Score each crop-region combination against:
+
+1. **Field access:** Can the team reach enough farmers and obtain permission to collect consistent data?
+2. **Buyer access:** Can the team reach real buyers for that crop and geography?
+3. **Data readiness:** Are planting dates, acreage, crop varieties, historical harvests, and actual yields available or collectable?
+4. **Forecasting feasibility:** Is there a defensible method and relevant agronomic expertise to estimate yield?
+5. **Market timing:** Do buyers need advance visibility early enough for an alert to change procurement decisions?
+6. **Aggregation:** Can supply from individual farms be consolidated into quantities that matter to buyers?
+7. **Operational feasibility:** Can field updates, verification, connectivity, and support be managed with current resources?
+
+A crop-region combination with accessible farmers, usable data, and committed buyers is a better starting point than a broad national scope.
+
+## 13. Decisions still open
+
+- First pilot crop and bounded geography.
+- Counties/sub-counties and specific farmer groups or cooperatives accessible in each region.
+- Whether larger farms participate in the first pilot and in what role.
+- Exact Central Kenya export-oriented crops and relevant value-chain buyers.
+
+## 14. Decisions still open
 
 - Initial crop(s) and geographic pilot area.
 - First farmer and cooperative profiles.
