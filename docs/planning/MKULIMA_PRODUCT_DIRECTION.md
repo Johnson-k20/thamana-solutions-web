@@ -278,3 +278,86 @@ A crop-region combination with accessible farmers, usable data, and committed bu
 **Mkulima aims to connect smallholder farmers with buyers by turning farm and production data into clearer visibility of expected harvests, helping farmers communicate upcoming supply and helping buyers anticipate and plan for it.**
 
 This is a working product statement. It should be revised after field validation, not treated as a proven market claim.
+
+
+## 15. Buyer-side discovery: traders, millers, and supply scarcity
+
+The founder reports that Thamana's current buyer-side access is primarily through **traders and millers**. Their sourcing behaviour is not uniform:
+
+- Some buyers purchase directly from individual farmers.
+- Millers may source from individual farmers, but also search across the country for maize in bulk when local or nearby supply is insufficient.
+- Buyers can face quantity shortfalls. The founder identifies the current season's scarce rains and anticipated maize scarcity as an example; the expectation of substantial price increases is a market concern to investigate, not a verified price forecast.
+
+This makes buyer discovery more specific than simply asking whether buyers want to meet farmers. Mkulima needs to understand how buyers assemble enough volume, how they respond when expected supply is short, and what information would change their sourcing decisions.
+
+### What the supply-visibility proposition could improve
+
+Credible, regularly updated expected-yield information may help:
+
+- Show buyers where maize is likely to be available, in what approximate quantities, and within what harvest window.
+- Identify fragmented supply across several farms or farmer groups that could potentially be aggregated.
+- Reduce time and cost spent searching for supply, making repeated calls, travelling to check availability, or pursuing sources that cannot meet the required quantity.
+- Help traders and millers plan procurement, transport, storage, processing capacity, and sourcing from alternative locations earlier.
+- Give farmers and cooperatives a clearer route to buyers who have a relevant requirement, potentially reducing dependence on informal discovery channels.
+
+These are potential benefits to test, not guaranteed outcomes. Better information cannot create maize where drought or other conditions have reduced production. It cannot by itself prevent scarcity or price increases, guarantee a buyer, ensure a farmer's produce meets a miller's specification, or eliminate transport and aggregation costs.
+
+### Distinguish trader and miller requirements
+
+**Traders** may prioritise:
+- Available quantity and how quickly it can be assembled.
+- Farm or aggregation location and transport access.
+- Expected harvest or readiness date.
+- Indicative price and room for negotiation.
+- Variety, condition, and buyer-specific quality expectations.
+- Whether the supply is from one farm, multiple farmers, or a cooperative.
+
+**Millers** may prioritise:
+- Reliable bulk volumes and continuity of supply.
+- Maize quality, moisture content, grain condition, and relevant grading or acceptance criteria.
+- Delivery location, schedule, and ability to meet procurement requirements.
+- Traceability or confidence in the source and reported quantity.
+- Whether supply can be consolidated to meet a minimum consignment.
+- Price, payment terms, and the cost of sourcing from distant regions.
+
+These are discovery prompts, not assumed universal requirements. Interview each buyer and record their actual procurement criteria.
+
+### Map the real procurement process
+
+For each trader or miller interviewed, document:
+
+1. Where they normally source maize and the proportion sourced directly from farmers, cooperatives, traders, or other aggregators.
+2. How they discover individual farmers and available bulk quantities today.
+3. The minimum quantity that makes a sourcing trip or transaction worthwhile.
+4. What happens when a source cannot provide the promised quantity.
+5. How far they search when local supply is insufficient, and what additional transport or coordination costs arise.
+6. How early they would use an expected-harvest estimate and what accuracy or evidence they would require.
+7. Which quality checks are performed before purchase and who bears the cost if produce fails acceptance.
+8. Whether they would act on a forecast by contacting a farmer, reserving supply, arranging aggregation, or planning a trip.
+9. What information they would pay for, and what they consider basic sourcing information that should be free.
+
+### Direct farmer-to-buyer connection versus aggregation
+
+Direct connection is a useful goal, but it should not be treated as the only or always-best transaction structure. An individual smallholder may not have enough produce to meet a trader's or miller's bulk requirement. Aggregation through a cooperative, farmer group, or trusted local intermediary may therefore be essential.
+
+Mkulima should support discovery of individual supply while making the combined available quantity visible where aggregation is feasible. Any aggregated estimate must show its source farms or groups, the status of each contribution, and whether quantities are merely forecast, farmer-reported, cooperative-verified, or physically confirmed. The platform should not add uncertain estimates together and present the total as committed stock.
+
+The product should also avoid assuming that an alert equals a completed trade. Quality assessment, price negotiation, payment, transport, collection, and dispute handling remain real-world steps that need clear responsibility.
+
+### Initial buyer-side hypothesis to test around maize
+
+Given the reported access to maize-growing areas around Eldoret and wider Rift Valley, and the current relationships with traders and millers, a **maize procurement discovery study** is a plausible first investigation. It is not yet a decision to launch the first pilot there.
+
+The study should compare:
+- Traders who buy directly from individual farmers.
+- Traders who aggregate from multiple farmers or intermediaries.
+- Millers who procure from farmers and local networks.
+- Millers who search nationally for bulk supply when nearby quantities are inadequate.
+
+The key test is whether credible forward-looking supply information changes buyer behaviour: does it help them find viable quantities earlier, reduce wasted sourcing effort, improve aggregation, or plan procurement better? If it does not change a decision or reduce a measurable cost, the forecast may be interesting but not commercially valuable.
+
+### Evidence required before making market claims
+
+For the current season's scarcity and expected price movement, collect dated evidence from multiple independent traders, millers, farmer groups, and relevant market sources. Record the crop, grade, location, date, quoted price, volume available, and whether the figure is an offer, completed transaction, or estimate. Do not publish a general claim that prices will rise sharply based only on informal expectations.
+
+For the Mkulima pilot, compare forecast supply with actual harvested and saleable quantities, not just planted acreage or farmer optimism. Track buyer actions and sourcing costs alongside model accuracy. This will show whether Mkulima creates operational value even in seasons when supply is constrained.
