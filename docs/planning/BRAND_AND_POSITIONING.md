@@ -1,6 +1,6 @@
 # Thamana Solutions — Brand and Positioning
 
-**Status:** Strategic direction based on founder input; visual identity not yet approved  
+**Status:** Brand identity baseline established from the founder-supplied visual board; final asset specifications remain to be collected  
 **Purpose:** Translate the company's business and human purpose into a clear, credible brand before design begins.
 
 ## 1. Brand foundation
@@ -66,30 +66,82 @@ The following hierarchy is recommended:
 
 Do not put every service, product, and aspiration into the homepage hero. The message needs a clear entry point.
 
-## 6. Tagline exploration
+## 6. Tagline and positioning language
 
-Potential territories—not approved taglines:
+The supplied brand board establishes the brand tagline:
 
-- “A bridge to what's next.”
-- “Helping businesses take the next step.”
-- “Practical technology. Lasting progress.”
+**“Intelligent Solutions. Lasting Impact.”**
 
-The final line should be distinctive, natural to say, and broad enough to accommodate both business services and the company's long-term product-building ambition without making the main commercial offer vague.
+Use this wording as the tagline in the primary brand lockup and in appropriate brand-signature contexts. Do not replace it with a different slogan in logo artwork.
 
-## 7. Existing visual direction
+The founder's **bridge to the next step** metaphor remains the underlying positioning idea: Thamana helps businesses move from their current way of operating toward a more capable and connected future. It is a strategic metaphor, not a competing logo tagline.
 
-Previous explorations provide a starting reference:
+The website mockup on the board uses **“Building intelligent solutions for a smarter tomorrow.”** Treat this as a reference for homepage headline tone, not as a second official tagline. Final homepage copy should still make the SME proposition concrete.
 
-- Silver and blue as core identity colours.
-- Deep charcoal and dark slate as possible foundations.
-- Electric blue or cyan as restrained accents.
-- Clean, modern typography.
-- Subtle technical geometry or grid details.
-- Spacious layouts and purposeful motion.
+## 7. Visual identity baseline
 
-These are directional references, not a locked design system. The new design phase must test contrast, accessibility, legibility, responsiveness, and consistency. The identity should feel modern and technically grounded without becoming a generic futuristic dashboard aesthetic.
+The supplied brand board is the source of truth for the current visual identity baseline.
 
-## 8. Verbal identity
+### Core colour palette
+
+| Colour | HEX | Intended use |
+|---|---|---|
+| Obsidian Black | `#0A0A0A` | Primary dark canvas and high-contrast backgrounds |
+| Graphite | `#1A1A1A` | Secondary dark surfaces, panels, and depth |
+| Soft Platinum | `#E5E7EB` | Primary light text, logo treatment, and light-background surfaces |
+| Electric Cyan | `#00C2FF` | Accent, selected logo detail, interactive emphasis, and restrained glow |
+
+Use the exact HEX values as design tokens. Do not substitute the older repository's approximate OKLCH values without checking the rendered result against this palette. Cyan should be an accent rather than a dominant page fill.
+
+### Logo system
+
+The board shows these intended variants:
+- Icon-only mark.
+- Horizontal logo lockup.
+- Stacked logo lockup.
+- Dark-background treatment.
+- Light-background treatment.
+- Monochrome versions.
+
+The angular geometric monogram and wordmark should be treated as one identity system. Preserve the supplied proportions, spacing, alignment, and colour relationships. Do not stretch, skew, casually recolour, add effects to, or recreate the mark from a screenshot.
+
+The current uploaded board is a visual reference, not a substitute for production logo assets. Obtain the original vector logo and approved exports (preferably SVG, plus PNG variants) before implementation. Confirm clear space, minimum size, favicon/app-icon treatment, and any restrictions with the asset owner.
+
+### Visual language
+
+- Dark-first composition using Obsidian Black and Graphite.
+- Platinum typography and fine neutral dividers.
+- Electric Cyan used selectively for emphasis and interaction.
+- Clean geometric structure, precise alignment, and generous negative space.
+- Subtle technical grids, connected geometry, and dimensional forms where they reinforce the subject.
+- Controlled lighting and restrained glow; avoid excessive neon effects.
+- The light-background logo variant permits light surfaces where they improve legibility or content hierarchy. It does not, by itself, require a whole-site light-mode toggle.
+
+### Typography
+
+The board establishes a modern, geometric sans-serif direction with widely tracked uppercase brand lettering and a smaller, widely tracked tagline. The exact typeface family and weights are not identified by the board and remain to be specified.
+
+Prior repository typography (Space Grotesk and Space Mono) may be evaluated as a starting reference, not treated as an approved requirement. Prioritise legibility and a clear hierarchy for body copy; reserve wide tracking and uppercase styling for brand and navigation moments.
+
+## 8. Legacy website as a reference
+
+The previous repository, [`thamana-solutions3.0`](https://github.com/Johnson-k20/thamana-solutions3.0), is a reference for visual exploration and lessons learned. It is not the source of truth for the new brand or for current service/product claims.
+
+Elements worth evaluating and selectively carrying forward:
+- Dark-first presentation with cyan accents.
+- Clean, spacious layouts and restrained scroll-reveal motion.
+- Geometric/dimensional visual motifs, including the cube imagery also echoed in the supplied brand board's website mockup.
+- A clear services section, team introduction, and direct contact path.
+
+Do not copy the old implementation wholesale. In particular:
+- Replace its placeholder-style navigation mark with the official Thamana logo assets.
+- Use the exact palette in this document rather than relying on approximate theme tokens.
+- Review its service taxonomy against the current capability inventory; the older site lists offerings and technical consulting claims that are not all part of the currently confirmed service scope.
+- Treat its project cards, client names, project counts, satisfaction figures, prices, and technology stacks as unverified until the team supplies evidence and permission to publish them.
+- The legacy `src/data/index.ts` does not document the named internal portfolio projects Unfettered, Echoes, Uelewa, Mkulima, or Thamana POS. Their descriptions must come from their own product records, not from the old showcase cards.
+- Reuse design lessons and validated assets, not old code or unsupported claims.
+
+## 9. Verbal identity
 
 The voice should be confident, clear, specific, and commercially grounded. It should explain what changes for the customer rather than relying on abstract technology language.
 
@@ -102,13 +154,16 @@ Avoid:
 - Claims about results that cannot be substantiated.
 - Making the community purpose sound like a vague corporate slogan; connect it to the actual intent and work of the products.
 
-## 9. Items requiring approval
+## 10. Items requiring confirmation
 
-- Final positioning statement and tagline.
+The tagline and core palette are established by the supplied brand board. The following implementation and strategy details still require confirmation:
+
+- Final positioning statement and homepage headline.
 - Mission and vision.
 - Brand values and their practical behaviours.
 - Balance and navigation between business services and internal products.
 - Primary and secondary audiences.
 - Brand personality and writing rules.
-- Colour palette and typography.
-- Logo usage and asset specifications.
+- Exact typeface families and weights.
+- Original vector logo files, exports, clear space, minimum size, and favicon treatment.
+- Accessibility checks for the palette in actual interface states.
