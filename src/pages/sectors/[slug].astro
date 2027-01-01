@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageIntro from "@/components/PageIntro.astro";
+import { sectors } from "@/data/sectors";
+export function getStaticPaths(){return sectors.map((sector)=>({params:{slug:sector.slug},props:{sector}}));}
+const {sector}=Astro.props;
+---
+<BaseLayout title={sector.seoTitle} description={sector.seoDescription}>
+<PageIntro eyebrow="SECTOR FOCUS" title={sector.title} description={sector.summary}/>
+<section class="content-section container"><div class="two-column"><div class="prose"><h2>Operational challenges worth understanding</h2><ul>{sector.challenges.map((challenge)=><li>{challenge}</li>)}</ul><p>These are examples of problems we can explore with a business. They are not assumptions about every organisation in this sector, and they do not imply a prebuilt vertical product.</p></div><aside class="detail-panel"><h2>Relevant service areas</h2><ul>{sector.relevantServices.map((service)=><li>{service}</li>)}</ul><a class="button" href="/contact/">Discuss your business needs</a></aside></div></section>
+</BaseLayout>
