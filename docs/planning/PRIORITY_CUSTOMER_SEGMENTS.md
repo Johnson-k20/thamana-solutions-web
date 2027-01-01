@@ -20,7 +20,11 @@ Thamana's Mkulima product is intended to connect smallholder farmers with buyers
 
 The platform ambition does not replace direct service work. Thamana should also identify and solve individual farmer and cooperative problems that fit its current capabilities. Those engagements can provide learning, trust, and insight, but client information must not be reused as product training or platform data without appropriate notice, permissions, and safeguards.
 
-## 2. Smallholder farmers
+## 2. Accessible agricultural geography
+
+The team reports potential farm access from smallholder to larger operations in Rift Valley, including an initial interest in maize, beans, and potatoes. Eldoret and surrounding areas are of particular interest for maize. The team also reports potential access in Central Kenya, including tea-growing areas and producers of export-oriented food crops. The exact counties, sub-counties, crops, cooperatives, and buyer relationships still need to be mapped. These are access opportunities and crop hypotheses, not confirmed pilot commitments or validated markets. Mkulima should begin with one crop and a bounded geography where both farmer data and buyer participation can be secured. See [Mkulima Product Direction](MKULIMA_PRODUCT_DIRECTION.md).
+
+## 3. Smallholder farmers
 
 ### Why this group matters
 Smallholder farmers are a priority audience for understanding agricultural workflows and the realities of technology use in farming. Thamana's farming experience and existing agricultural relationships may help the team conduct grounded discovery.
@@ -41,7 +45,7 @@ Smallholder farmers may be users or beneficiaries without being the paying custo
 
 Do not propose an app as the default answer. First establish the farmer's existing workflow, the value of solving the problem, who benefits, who pays, and how the service would work under local connectivity and device constraints.
 
-## 3. Agricultural cooperatives and farmer organisations
+## 4. Agricultural cooperatives and farmer organisations
 
 Cooperatives may be important institutional participants in Mkulima: they could help consolidate member production information, coordinate collection, and communicate expected supply to buyers. Their ability and willingness to perform these roles must be tested.
 
@@ -75,7 +79,7 @@ Any system involving sensitive member, financial, or production data requires cl
 - What devices and connectivity are available at the office and collection points?
 - Are there existing systems that must be integrated or retained?
 
-## 4. Retail, wholesale and distribution businesses
+## 5. Retail, wholesale and distribution businesses
 
 The team expects to have access to contacts in this sector. Treat those relationships as an early customer-discovery channel, not as confirmed customers or proof of demand.
 
@@ -102,7 +106,7 @@ The team expects to have access to contacts in this sector. Treat those relation
 
 The Thamana POS is still in development and must not be represented as a currently available product. Early conversations can help validate retail workflows and inform product requirements, but must not promise a delivery date or feature set that has not been established.
 
-## 5. How to conduct early discovery
+## 6. How to conduct early discovery
 
 For each conversation:
 
@@ -116,7 +120,7 @@ For each conversation:
 
 Do not lead with a predetermined product pitch. Discovery should test whether a problem exists and whether a feasible, valuable solution can be delivered.
 
-## 6. What we need to learn before choosing a first offer
+## 7. What we need to learn before choosing a first offer
 
 - Which customer group can we reach consistently?
 - Which problem is urgent enough to attract a paying customer?
@@ -125,6 +129,6 @@ Do not lead with a predetermined product pitch. Discovery should test whether a 
 - Can the work be repeated for other customers without excessive customisation?
 - What support, training, maintenance, data protection, and ongoing costs would be required?
 
-## 7. Working strategic position
+## 8. Working strategic position
 
 Thamana will initially learn from smallholder farmers and cooperatives in agriculture, while using available business relationships to open conversations with retail, wholesale, and distribution businesses. The aim is to identify concrete, repeatable business problems that match present delivery capability and can support sustainable customer relationships.
