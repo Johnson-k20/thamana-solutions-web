@@ -1,0 +1,21 @@
+---
+import { siteConfig } from "@/config/site";
+const currentPath = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="/" aria-label="Thamana Solutions home">
+      <span class="wordmark-name">THAMANA</span>
+      <span class="wordmark-tagline">{siteConfig.tagline}</span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      {siteConfig.navigation.map((item) => (
+        <a href={item.href} aria-current={currentPath === item.href ? "page" : undefined}
+          class:list={{ "nav-link": true, "is-active": currentPath === item.href }}>
+          {item.label}
+        </a>
+      ))}
+    </nav>
+    <a class="button button-small header-cta" href="/contact/">Discuss a project</a>
+  </div>
+</header>

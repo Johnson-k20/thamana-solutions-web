@@ -1,38 +1,105 @@
 # Thamana Solutions — Website
 
-The new, independent website project for Thamana Solutions.
+The independent company website for Thamana Solutions.
 
-## Project status
+## Product and business direction
 
-**Phase:** Discovery and definition  
-**Implementation:** Not started  
-**Production deployment:** Not configured
+The website has two distinct pillars:
 
-This repository is being developed from a clean foundation. The previous website repository is retained as a reference for existing content, design decisions, and lessons learned; it is not the codebase for this project.
+1. **Services** — scoped technology work businesses can engage Thamana to deliver.
+2. **Products** — original software initiatives Thamana is independently developing.
 
-## Project documentation
+The commercial proposition leads the homepage. The product portfolio has its own section and routes. Product maturity is stated honestly; concepts and prototypes are not presented as released products.
 
-Project strategy and requirements are maintained separately from application source code under [`docs/planning/`](docs/planning/).
+## Technology
 
-Start with:
+- Astro 7 and TypeScript.
+- Static site generation: every public route is pre-rendered into HTML.
+- Minimal browser JavaScript; no frontend framework for static content.
+- No application server or database required to serve the marketing website.
+- Build output: `dist/`.
 
-1. [Company blueprint](docs/planning/THAMANA_COMPANY_BLUEPRINT.md)
-2. [Business model](docs/planning/BUSINESS_MODEL.md)
-3. [Sector focus](docs/planning/SECTOR_FOCUS.md)
-4. [Services and products](docs/planning/SERVICES_AND_PRODUCTS.md)
-5. [Mkulima product direction](docs/planning/MKULIMA_PRODUCT_DIRECTION.md)
-6. [Original product portfolio register](docs/planning/PRODUCT_PORTFOLIO_REGISTER.md)
-7. [Brand and positioning](docs/planning/BRAND_AND_POSITIONING.md)
-8. [Website content strategy](docs/planning/WEBSITE_CONTENT_STRATEGY.md)
-9. [Website requirements](docs/planning/WEBSITE_REQUIREMENTS.md)
-10. [Pre-design deliverables and approval gate](docs/planning/PRE_DESIGN_DELIVERABLES.md)
-11. [Technical specification](docs/planning/TECHNICAL_SPECIFICATION.md)
+Static output is a deliberate choice for SEO, performance, operational simplicity and compatibility with conventional web hosting. A separate API can be introduced when a genuine requirement exists.
 
-## Working principles
+## Local development
 
-- Define the business before designing the website.
-- Separate confirmed capabilities from planned capabilities.
-- Keep business services distinct from Thamana's internally originated software.
-- Do not publish invented clients, testimonials, metrics, case studies, or delivery claims.
-- Keep business decisions and technical implementation independently maintainable.
-- Validate changes before declaring them production-ready.
+Requirements: Node.js 22.23.4 or later and npm.
+
+```bash
+npm install
+cp .env.example .env
+npm run dev
+```
+
+Set `PUBLIC_SITE_URL` to the confirmed canonical production HTTPS origin before a production build. Without it, pages are marked noindex and the generated robots file blocks crawling.
+
+```bash
+npm run build
+npm run preview
+```
+
+## Repository map
+
+```text
+src/
+  components/       Shared interface components and SEO metadata
+  config/           Brand, site and navigation configuration
+  data/             Structured service, product and sector content
+  layouts/          Shared document/page shell
+  pages/            Public routes; route files map to URLs
+  styles/           Design tokens and global styles
+public/
+  brand/            Approved logo and brand assets
+  images/           Optimised public images
+scripts/             Build-time sitemap and robots generation
+docs/
+  architecture/      Code and route architecture
+  deployment/        Hosting and release procedures
+  seo/               Search strategy and technical SEO
+  planning/          Company, service and product source-of-truth documents
+.github/workflows/   Automated build verification
+```
+
+## Public route map
+
+- `/` — Home
+- `/services/` — Services overview
+- `/services/digital-experiences/`
+- `/services/business-automation/`
+- `/services/software-systems-integration/`
+- `/services/technical-support-consultation/`
+- `/sectors/` — Sector overview
+- `/sectors/retail-wholesale-distribution/`
+- `/sectors/agriculture-agribusiness/`
+- `/sectors/professional-business-services/`
+- `/products/` — Original product portfolio
+- `/products/unfettered/`
+- `/products/unfettered/creative/`
+- `/products/unfettered/kenya/`
+- `/products/uelewa/`
+- `/products/echoes/`
+- `/products/mkulima/`
+- `/products/thamana-pos/`
+- `/about/`
+- `/contact/`
+
+## Hosting
+
+The intended initial deployment is a static build on a compatible HostAfrica plan. Upload the **contents** of `dist/` to the domain's configured document root (commonly `public_html/`; confirm the exact directory in the hosting control panel).
+
+Node.js is required to build the site, not to serve the generated static files. See [Hosting and deployment](docs/deployment/HOSTING_AND_DEPLOYMENT.md).
+
+## Launch gates
+
+- Confirm the production domain and set `PUBLIC_SITE_URL`.
+- Obtain approved original logo, favicon and social-sharing assets.
+- Confirm public contact details and service geography.
+- Configure and test the contact-form receiver before enabling submissions.
+- Review product maturity labels and public claims with their owners.
+- Complete [the release checklist](docs/deployment/RELEASE_CHECKLIST.md).
+
+## Scope boundary
+
+This repository contains the Thamana company marketing website. It is not the runtime or backend for Thamana's independent products. Product applications, databases and APIs remain separately deployable systems.
+
+Planning documents remain under [docs/planning](docs/planning/).

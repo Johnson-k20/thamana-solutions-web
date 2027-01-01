@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PageIntro from "@/components/PageIntro.astro";
+import { unfetteredExperiences } from "@/data/products";
+export function getStaticPaths(){return unfetteredExperiences.map((experience)=>({params:{experience:experience.slug},props:{experience}}));}
+const {experience}=Astro.props;
+---
+<BaseLayout title={experience.seoTitle} description={experience.seoDescription}>
+<PageIntro eyebrow="UNFETTERED · DISTINCT EXPERIENCE" title={experience.name} description={experience.tagline}/>
+<section class="content-section container"><div class="two-column"><div class="prose"><span class="status-line">{experience.maturity}</span><p class="lead">{experience.description}</p><h2>Intended audience</h2><p>{experience.audience}</p><p><a class="text-link" href="/products/unfettered/">Back to the Unfettered family →</a></p></div><aside class="detail-panel"><h2>A distinct experience</h2><p>Unfettered Creative and Unfettered Kenya share a philosophical identity, but they are not one generic content platform. Their content, context, rights and governance requirements remain distinct.</p></aside></div></section>
+</BaseLayout>
