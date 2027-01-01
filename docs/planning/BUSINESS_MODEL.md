@@ -25,7 +25,23 @@ Thamana's principal target is businesses that need to take a practical next step
 
 The customer should not need to know exactly which technology to buy. Thamana's role is to understand the problem, assess options, and recommend a proportionate solution.
 
-## 3. Value proposition
+## 3. Initial sector focus
+
+The founders have selected three initial commercial focus areas:
+
+1. **Retail, wholesale and distribution**
+2. **Agriculture and agribusiness**
+3. **Professional and business services**
+
+**Hospitality and food services** are a later expansion area. This sequencing reflects the team's stated access and background: the founder and CEO have farming/agribusiness connections, while the sales lead has business relationships. Those relationships are an initial route to discovery and customer conversations, not proof of demand or guaranteed customer acquisition.
+
+The sector strategy is documented in [Sector Focus](SECTOR_FOCUS.md).
+
+The focus should be applied as a market-entry sequence, not as a claim that Thamana has industry-specific products ready for every sector. Initially, Thamana should take its existing services—websites, scoped simple automation, integrations, consultations, and hardware maintenance—and apply them to verified problems in these sectors.
+
+Do not build a separate software platform for every sector before validating demand. Look for recurring problems that can be solved through repeatable service packages or, later, justified product development.
+
+## 4. Value proposition
 
 **Working value proposition:** Thamana helps growing businesses take their next step with practical technology, implementation, and continuing support.
 
@@ -40,7 +56,7 @@ The value should be demonstrated through specific customer outcomes:
 
 Do not promise revenue growth, guaranteed efficiency gains, or business transformation without evidence and a clearly defined scope.
 
-## 4. Services and potential revenue
+## 5. Services and potential revenue
 
 Based on the capabilities currently reported, the initial service lines are:
 
@@ -54,7 +70,7 @@ Potential revenue mechanisms to evaluate include fixed-scope project fees, miles
 
 The POS system is in development and should not be counted as a currently available product or source of recurring revenue.
 
-## 5. Original software portfolio
+## 6. Original software portfolio
 
 Thamana's internal projects currently named by the founder are:
 
@@ -76,7 +92,7 @@ The product-by-product business model is still unknown. Each project needs its o
 
 Do not assume these projects are all intended to generate revenue. Their purpose may be social, educational, cultural, commercial, or a combination, and this must be established individually.
 
-## 6. Customer relationship and delivery philosophy
+## 7. Customer relationship and delivery philosophy
 
 Thamana's intended role is to stay useful as the customer's needs evolve, not merely deliver a website or automation and disappear.
 
@@ -91,7 +107,7 @@ A potential engagement lifecycle is:
 
 This is a proposed operating model. It must be matched to actual team capacity, service agreements, and support availability.
 
-## 7. Go-to-market focus
+## 8. Go-to-market focus
 
 To avoid spreading a young team too thin, Thamana should prioritise a small number of service offers that are both deliverable and easy for customers to understand.
 
@@ -106,7 +122,7 @@ Prioritisation should consider:
 
 The website should lead with the primary SME business-enablement proposition. Internal software projects can be presented as a distinct portfolio or studio area, not mixed into the service list as though they are client deliverables.
 
-## 8. Risks and constraints
+## 9. Risks and constraints
 
 - Trying to serve every business type and every individual equally may dilute the core proposition.
 - Promising end-to-end transformation can exceed current capacity.
@@ -115,17 +131,20 @@ The website should lead with the primary SME business-enablement proposition. In
 - Integrations depend on third-party APIs, access permissions, pricing, and platform changes.
 - Internally developed products create continuing obligations for security, maintenance, support, and stewardship.
 - Mission-led products may need different funding and governance from commercial services.
+- Sector familiarity can create access, but assumptions about customer problems and budgets still need direct validation.
 
-## 9. Decisions required
+## 10. Decisions required
 
 | Topic | Status |
 |---|---|
-| Initial SME customer segments | Open |
-| Priority industries within the SME market | Open |
+| Initial sector priorities | Direction selected; validate with customer discovery |
+| First customer profiles within each sector | Open |
+| Specific high-value problems to solve | Open |
 | First packaged service offer | Open |
 | Consultation format and fees | Open |
 | Hardware maintenance scope and geography | Open |
 | Project pricing and payment terms | Open |
 | Ongoing support and maintenance model | Open |
+| Hospitality entry timing and conditions | Later expansion; define readiness criteria |
 | Individual product models and governance | Open |
 | Sales qualification and customer onboarding | Open |
